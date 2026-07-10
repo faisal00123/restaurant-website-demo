@@ -1,171 +1,182 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="reservation.css">
-    <title>Restaurant Page</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - Chopstick Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
+<body class="bg-stone-900 text-white font-sans">
+    <header class="bg-stone-900 sticky top-0 z-50 border-b border-amber-600/30">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <img class="h-16 w-16 object-contain" src="logo.png" alt="Chopstick Cuisine Logo">
+                </div>
 
-<body>
-    <header class="section1 bg-color">
-        <div class="sec1div1-header ">
-            <img class="logoimg" src="logo.png" alt="pic">
-            <img class="homeleafright" src="home-leaf-right.webp" alt="leaf pic">
-        </div>
-        <div class="sec1div2-header ">
-            <div class="div2div1">
-                <p><a class="home" style="
-                text-decoration: none;" href="index.html">Home</a></p>
-                <p style="color: #CA9C5E;">About</p>
-                <p class="menu-class">Our Menu
-                <ul style="background-color: white;" class="menu-list">
-                    <li><a style="text-decoration: none;
-                        color: black;" href="breakfast1.html">BREAKFAST</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;" href="lunch2.html">LUNCH</a></li>
-                    <li><a style="text-decoration: none;
-                            color: black;" href="starter.html">STARTER</a></li>
-                    <li><a style="color: black;
-                    text-decoration: none;" href="bbq.html">BBQ</a></li>
-                    <li><a style="text-decoration: none;
-                        color: black;" href="fast-food.html">FAST FOOD</a></li>
-                    <li><a style="text-decoration: none;
-                        color: black;" href="hotpot.html">HOTPOT</a></li>
-                    <li><a style="text-decoration: none;
-                            color: black;" href="staple.html">STAPLE</a></li>
-                    <li><a style="text-decoration: none;
-                        color: black;" href="drinks.html">DRINKS</a></li>
-                    <li><a style="text-decoration: none;
-                        color: black;" href="soup.html">SOUP</a></li>
-                    <li><a style="text-decoration: none;
-                        color: black;" href="dessert.html">DESSERTS</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;" href="noodles.html">NOODLES</a></li>
-                </ul>
-                </p>
-                <p class="cont" style="margin-right: 0px;"><a href="Contact.html">Contact</a></p>
-                <p><a class="home" style="
-                text-decoration: none;" href="policy.html">Policies</a></p>
-                <p><a class="home" style="
-                    text-decoration: none;" href="blog.html">Blog</a></p>
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Home</a>
+                    <span class="text-amber-500 text-sm tracking-wider uppercase">About</span>
+                    <div class="relative group">
+                        <span class="text-white text-sm tracking-wider uppercase cursor-pointer">Our Menu</span>
+                        <ul class="absolute left-0 top-full mt-2 bg-white text-black shadow-xl rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 min-w-40 z-50">
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="breakfast1.html">BREAKFAST</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="lunch2.html">LUNCH</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="starter.html">STARTER</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="bbq.html">BBQ</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="fast-food.html">FAST FOOD</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="hotpot.html">HOTPOT</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="staple.html">STAPLE</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="drinks.html">DRINKS</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="soup.html">SOUP</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="dessert.html">DESSERTS</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 text-sm" href="noodles.html">NOODLES</a></li>
+                        </ul>
+                    </div>
+                    <a href="Contact.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Contact</a>
+                    <a href="policy.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Policies</a>
+                    <a href="blog.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Blog</a>
+                </nav>
+
+                <div class="hidden lg:flex items-center gap-6">
+                    <img class="h-12 w-12 object-contain" src="image-from-rawpixel-id-2357383-png (1).webp" alt="Decorative">
+                    <img class="h-12 w-12 object-contain" src="icecream.png" alt="Ice Cream">
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4 border-t border-amber-600/30 pt-4">
+                <nav class="flex flex-col gap-3">
+                    <a href="index.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Home</a>
+                    <span class="text-amber-500 text-sm tracking-wider uppercase">About</span>
+                    <details class="group">
+                        <summary class="text-white text-sm tracking-wider uppercase cursor-pointer list-none">Our Menu</summary>
+                        <ul class="mt-2 ml-4 bg-stone-800 rounded-md overflow-hidden">
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="breakfast1.html">BREAKFAST</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="lunch2.html">LUNCH</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="starter.html">STARTER</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="bbq.html">BBQ</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="fast-food.html">FAST FOOD</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="hotpot.html">HOTPOT</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="staple.html">STAPLE</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="drinks.html">DRINKS</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="soup.html">SOUP</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="dessert.html">DESSERTS</a></li>
+                            <li><a class="block px-4 py-2 hover:bg-amber-100 hover:text-black text-sm" href="noodles.html">NOODLES</a></li>
+                        </ul>
+                    </details>
+                    <a href="Contact.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Contact</a>
+                    <a href="policy.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Policies</a>
+                    <a href="blog.html" class="text-white hover:text-amber-500 transition-colors text-sm tracking-wider uppercase">Blog</a>
+                </nav>
             </div>
         </div>
-
-        <div class="sec1div3 ">
-            <img class="rawpixel" src="image-from-rawpixel-id-2357383-png (1).webp" alt="rawpixel">
-            <img class="icecream" src="icecream.png" alt="rawpixel">
-        </div>
-
     </header>
 
-    <div class="main">
-        <div class="header">
-            <h3>
-                <center>HAVE THE BEST FOOD ANYTIME</center>
-            </h3>
-            <div style="    display: flex;
-            align-items: baseline;
-            justify-content: center;">
-                <div><img style="    width: 185px;
-                    margin-right: 89px;" src="design.jpeg" alt=""></div>
-                <h2 style="font-size: 90px;
-                font-family: auto;
-                color: white;" class="headerheading">
-                    <center>RESERVATION</center>
-                </h2>
-                <div><img style="    width: 185px;
-                    margin-left: 89px;" src="design.jpeg" alt=""></div>
-            </div>
-            <h4>
-                <center>Spice up the fun with ChopStick Cusine and nourish your soul.</center>
-            </h4>
+    <main>
+        <div class="bg-gradient-to-b from-stone-900 via-stone-800 to-stone-900 py-16">
+            <div class="max-w-7xl mx-auto px-4">
+                <h3 class="text-center text-amber-500 text-lg md:text-xl tracking-widest mb-8 uppercase">HAVE THE BEST FOOD ANYTIME</h3>
 
+                <div class="flex items-center justify-center gap-4 md:gap-8 mb-8">
+                    <img class="hidden md:block w-32 lg:w-48 object-contain" src="design.jpeg" alt="Decorative">
+                    <img class="hidden md:block w-32 lg:w-48 object-contain rotate-180" src="design.jpeg" alt="Decorative">
+                    <h2 class="text-5xl md:text-7xl lg:text-8xl font-bold text-white tracking-wide text-center">RESERVATION</h2>
+                    <img class="hidden md:block w-32 lg:w-48 object-contain" src="design.jpeg" alt="Decorative">
+                    <img class="hidden md:block w-32 lg:w-48 object-contain rotate-180" src="design.jpeg" alt="Decorative">
+                </div>
 
-            <div class="menu-header">
-                <h2 class="menuheading">
-                    <center></center>
-                </h2>
+                <h4 class="text-center text-gray-300 text-lg md:text-xl tracking-wide">Spice up the fun with ChopStick Cusine and nourish your soul.</h4>
             </div>
         </div>
 
-        <div class="sec2">
-            <div class="sec2-div1">
-                <p class="sec2-p"> "Eating good food with your family and friends is always test better!" </p>
+        <section class="bg-stone-950 py-16 px-4">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="space-y-8">
+                        <p class="text-amber-500 text-xl md:text-2xl italic text-center md:text-left">"Eating good food with your family and friends is always test better!"</p>
 
-                <h4>Reservation with a call</h4>
+                        <div class="text-center md:text-left">
+                            <h4 class="text-3xl text-white font-semibold mb-4">Reservation with a call</h4>
+                            <p class="text-gray-300 text-lg leading-relaxed">We are just a call away to reserve your slots with us. Come up with your dates and reservation timings, and our customer service representative will reach out to you for confirmation.</p>
+                            <p class="text-amber-500 text-2xl font-bold mt-6">Please call us at : 03052610989</p>
+                        </div>
+                    </div>
 
-                <p class="sec2-p2">We are just a call away to reserve your slots with us. Come up with your dates and
-                    reservation timings, and our customer service representative will reach out to you for confirmation.
+                    <div class="space-y-8">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="bg-stone-800/50 p-6 rounded-lg border border-amber-600/30 hover:border-amber-500 transition-colors">
+                                <h5 class="text-amber-500 text-xl font-bold mb-2 uppercase tracking-wider">Breakfast Time</h5>
+                                <p class="text-gray-300">Monday-Sunday</p>
+                                <p class="text-white text-lg font-semibold">8:00AM - 12:00PM</p>
+                            </div>
+                            <div class="bg-stone-800/50 p-6 rounded-lg border border-amber-600/30 hover:border-amber-500 transition-colors">
+                                <h5 class="text-amber-500 text-xl font-bold mb-2 uppercase tracking-wider">Lunch Time</h5>
+                                <p class="text-gray-300">Monday-Sunday</p>
+                                <p class="text-white text-lg font-semibold">12:00PM - 4:00PM</p>
+                            </div>
+                        </div>
 
-                    Please call us at : 03052610989 </p>
+                        <div class="bg-stone-800/50 p-6 rounded-lg border border-amber-600/30 hover:border-amber-500 transition-colors">
+                            <h5 class="text-amber-500 text-xl font-bold mb-2 uppercase tracking-wider">Dinner Time</h5>
+                            <p class="text-gray-300">Monday-Sunday</p>
+                            <p class="text-white text-lg font-semibold">11:00PM - 05:30AM</p>
+                        </div>
+
+                        <div class="bg-stone-800/50 p-8 rounded-lg border border-amber-600/30 text-center">
+                            <h4 class="text-3xl text-white font-semibold mb-3">Location</h4>
+                            <p class="text-gray-300 text-xl mb-6">Old Clifton road, block 5.</p>
+                            <a href="#" class="inline-block bg-amber-600 hover:bg-amber-500 text-white font-bold py-4 px-8 rounded-lg transition-colors uppercase tracking-wider text-lg">Make An Online Reservation</a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="sec2-div2">
-                <div style="display: flex;" class="sec2-div2-div1">
-                    <div class="break">
-                        <h5>BREAKFAST TIME</h5>
-                        <p>Monday-Sunday</p>
-                        <p>8:00AM-12:00PM</p>
-                    </div>
-                    <div class="lunch">
-                        <h5>LUNCH TIME</h5>
-                        <p>Monday-Sunday</p>
-                        <p>12:00PM-4:00PM</p>
-                    </div>
-                </div class="sec2-div2-div1">
+        </section>
+    </main>
+
+    <footer class="bg-stone-900 border-t border-amber-600/30">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <img class="h-20 mb-4" src="logo.png" alt="Chopstick Cuisine Logo">
+                    <p class="text-gray-400 leading-relaxed">
+                        ChopStick cuisine is a new perspective of food reaching out to all the foodies. A fusion cuisine restaurant, situated on Old Clifton road, block 5. Offering a peaceful ambience and tasty food to spend valuable time with your family.
+                    </p>
+                </div>
 
                 <div>
-                    <div class="dinner">
-                        <h5 style="    font-size: 25px;
-                        margin-left: -26px;;">DINNER TIME</h5>
-                        <p>Monday-Sunday</p>
-                        <p>11:00PM-05:30pm</p>
-                    </div>
-                    <div class="locate">
-                        <h4 style="font-size: 40px;">Location</h4>
-                        <p style="font-size:20px ;"> Old Clifton road, block 5.</p>
-                        <button class="btn">Make An Online Reservation</button>
+                    <h4 class="text-white font-semibold text-lg mb-4 uppercase tracking-wider">Quick Links</h4>
+                    <nav class="flex flex-col gap-2">
+                        <a href="our menu.html" class="text-gray-400 hover:text-amber-500 transition-colors">OUR MENUS</a>
+                        <a href="reservation.html" class="text-gray-400 hover:text-amber-500 transition-colors">RESERVATION</a>
+                        <a href="aboutus.html" class="text-gray-400 hover:text-amber-500 transition-colors">ABOUT</a>
+                        <a href="Contact.html" class="text-gray-400 hover:text-amber-500 transition-colors">CONTACT US</a>
+                        <a href="career.html" class="text-gray-400 hover:text-amber-500 transition-colors">CAREERS</a>
+                    </nav>
+                </div>
+
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400 mb-4">© Copyright ChopStick Cuisine<br>All Right Reserved. Designed by Faisal Fayyaz</p>
+                    <div class="flex flex-col gap-2 text-gray-400">
+                        <span class="hover:text-amber-500 transition-colors cursor-pointer">Privacy Policy</span>
+                        <a href="terms.html" class="hover:text-amber-500 transition-colors">Terms of use</a>
                     </div>
                 </div>
             </div>
         </div>
+    </footer>
 
-
-
-
-
-        <footer class="section5">
-            <div class="sec5div1">
-                <img src="logo.png" alt=" logo">
-                <p class="sec5div1p">
-                    ChopStick cuisine is a new perspective of food <br>
-                    reaching out to all the foodies. A fusion cuisine <br>
-                    restaurant, situated on Old Clifton road, block 5.<br>
-                    Offering a peaceful ambience and tasty food to <br>
-                    spend valuable time with your family.
-                </p>
-            </div>
-            <div class="sec5div2">
-                <p class="sec5div2p">
-                    <a style="text-decoration: none; color: white;" href="our menu.html">OUR MENUS</a> <br>
-                    <a style="text-decoration: none; color: white;"  href="reservation.html">RESERVATION</a> <br>
-                    <a style="text-decoration: none; color: white;"  href="aboutus.html">ABOUT</a> <br>
-                    <a style="text-decoration: none; color: white;"  href="Contact.html">CONTACT US </a><br>
-                    <a style="text-decoration: none; color: white;"  href="career.html">CAREERS</a>
-                </p>
-            </div>
-            <div class="sec5div3">
-                <p class="copyright">
-                    © Copyright ChopStick Cuisine <br>
-                    All Right Reserved. Designed by Faisal Fayyaz
-                </p>
-                <div class="subp">
-                    <p> Privacy Policy </p>
-                    <p><a style="color: white; text-decoration: none;" href="terms.html">Terms of use </a></p>
-                </div>
-            </div>
-        </footer>
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
 </body>
-
 </html>

@@ -1,263 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chinese Resturant</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-        <link rel="icon" type="icon" href="./logo.png" >
-    <link rel="stylesheet" href="noodles.css">
+    <title>Noodles - Chopstick Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
+<body class="bg-[#0b1517] text-white font-sans">
 
-<body>
-
-    <!-- NAVBAR  -->
-    <!-- <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#"><img width="150px" src="./logo.png"></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Reservation</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            Our Menu
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="./breakfast.html">Break Fast</a></li>
-                            <li><a class="dropdown-item" href="./lunch.html">Lunch</a></li>
-                            <li><a class="dropdown-item" href="./hotpot.html">Hot Pot</a></li>
-                        </ul>
-                    </li>
-                </ul>
+    <header class="bg-[#0b1517] sticky top-0 z-50 border-b border-[#CA9C5E]/20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <img src="logo.png" alt="logo" class="h-16">
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="text-white hover:text-[#CA9C5E] transition-colors">Home</a>
+                    <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] transition-colors">About</a>
+                    <div class="relative group">
+                        <span class="cursor-pointer text-white hover:text-[#CA9C5E] transition-colors">Our Menu</span>
+                        <div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-white rounded-xl py-2 min-w-[200px] shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="breakfast1.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white rounded-t-xl transition-colors">Breakfast</a>
+                            <a href="lunch2.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Lunch</a>
+                            <a href="starter.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Starter</a>
+                            <a href="bbq.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">BBQ</a>
+                            <a href="fast-food.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Fast Food</a>
+                            <a href="hotpot.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Hotpot</a>
+                            <a href="staple.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Staple</a>
+                            <a href="drinks.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Drinks</a>
+                            <a href="soup.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Soup</a>
+                            <a href="dessert.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Desserts</a>
+                            <a href="noodles.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white rounded-b-xl transition-colors">Noodles</a>
+                        </div>
+                    </div>
+                    <a href="Contact.html" class="text-white hover:text-[#CA9C5E] transition-colors">Contact</a>
+                    <a href="policy.html" class="text-white hover:text-[#CA9C5E] transition-colors">Policies</a>
+                    <a href="blog.html" class="text-white hover:text-[#CA9C5E] transition-colors">Blog</a>
+                </nav>
+                <button id="menu-btn" class="lg:hidden text-white p-2">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
             </div>
         </div>
-    </nav> -->
-
-    <header class="section1">
-        <div class="sec1div1-header ">
-            <img class="logoimg" src="logo.png" alt="pic">
-            <img class="homeleafright" src="home-leaf-right.webp" alt="leaf pic">
-        </div>
-        <div class="sec1div2-header ">
-            <div class="div2div1">
-                <p class="home"><a href="index.html">Home</a></p>
-                <p class="abt"><a style="
-                    text-decoration: none;"  href="aboutus.html">About</a></p>
-                <p class="menu-class">Our Menu
-                    <ul class="menu-list">
-                        <li><a style="text-decoration: none;
-                            color: black;"  href="breakfast1.html">BREAKFAST</a></li>
-                                <li><a style="text-decoration: none;
-                                    color: black;" href="lunch2.html">LUNCH</a></li>
-                            <li><a style="text-decoration: none;
-                                color: black;" href="starter.html">STARTER</a></li>
-                        <li><a style="color: black;
-                            text-decoration: none;" href="bbq.html">BBQ</a></li>
-                            <li><a style="text-decoration: none;
-                                color: black;"  href="fast-food.html">FAST FOOD</a></li>
-                        <li><a style="text-decoration: none;
-                        color: black;" href="hotpot.html">HOTPOT</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;" href="staple.html">STAPLE</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;"  href="drinks.html">DRINKS</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;"  href="soup.html">SOUP</a></li>
-                            <li><a style="text-decoration: none;
-                                color: black;" href="dessert.html">DESSERTS</a></li>
-                                <li><a style="text-decoration: none;
-                                    color: black;" href="noodles.html">NOODLES</a></li>
-                    </ul>
-                </p>
-                <p class="cont" style="    margin-left: 0px;
-                "><a href="Contact.html">Contact</a></p>
-                <p class="policy1"><a style="
-                    text-decoration: none;"  href="policy.html">Policies</a></p>
-                    <p class="blog" ><a style="
-                        text-decoration: none;"  href="blog.html">Blog</a></p>
+        <div id="mobile-menu" class="lg:hidden hidden bg-[#0b1517] border-t border-[#CA9C5E]/20">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-white hover:text-[#CA9C5E] py-2">Home</a>
+                <a href="aboutus.html" class="block text-white hover:text-[#CA9C5E] py-2">About</a>
+                <a href="Contact.html" class="block text-white hover:text-[#CA9C5E] py-2">Contact</a>
+                <a href="policy.html" class="block text-white hover:text-[#CA9C5E] py-2">Policies</a>
+                <a href="blog.html" class="block text-white hover:text-[#CA9C5E] py-2">Blog</a>
             </div>
         </div>
-
-        <div class="sec1div3 ">
-            <img class="rawpixel" src="image-from-rawpixel-id-2357383-png (1).webp" alt="rawpixel">
-            <img class="icecream" src="icecream.png" alt="rawpixel">
-        </div>
-
     </header>
 
-    <!-- NAVBAR ENDED  -->
-
-    <!-- BODY -->
-    <div class="main">
-        <div class="header">
-            <h3>
-                <center>HAVE THE BEST FOOD ANYTIME</center>
-            </h3>
-            <div style="    display: flex;
-            align-items: baseline;
-            justify-content: center;">
-                <div><img style="    width: 185px;
-                    margin-right: 89px;
-                    padding-bottom:53px;" src="design.jpeg" alt=""></div>
-                <h2 style="font-size: 90px;
-                font-family: auto;
-                color: white;" class="headerheading">
-                    <center>NOODLES</center>
-                </h2>
-                <div><img style="    width: 185px;
-                    margin-left: 89px;
-                    padding-bottom:53px;" src="design.jpeg" alt=""></div>
-            </div>
-            <h4>
-                <center>Spice up the fun with ChopStick Cusine and nourish your soul.</center>
-            </h4>
-
-
-            <div class="menu-header">
-                <h2 class="menuheading">
-                    <center></center>
-                </h2>
-            </div>
+    <main class="bg-[#0b1517]">
+        <div class="text-center py-12">
+            <img src="design.jpeg" alt="design" class="mx-auto mb-4 w-40">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-4">NOODLES</h1>
+            <img src="design.jpeg" alt="design" class="mx-auto mb-4 w-40">
+            <p class="text-[#CA9C5E] text-lg">Hand-pulled, stir-fried, and simmered — noodles done right at ChopStick Cuisine.</p>
         </div>
 
-        <!-- Chicken BBQ  -->
-        <div class="menu-detail-1">
-            <div class="menu-image">
-                <img src="noodles-removebg-preview.png" width="500px" height="700px">
+        <section class="max-w-7xl mx-auto px-4 py-12">
+            <div class="flex flex-col lg:flex-row gap-8 mb-16">
+                <div class="lg:w-1/3"><img src="noodles.jpg" alt="noodles" class="w-full rounded-xl"></div>
+                <div class="lg:w-2/3">
+                    <h2 class="text-3xl text-[#CA9C5E] font-bold mb-4">ChopStick Cuisine's Noodle Menu</h2>
+                    <p class="text-white/70 mb-6">From hand-pulled lamian to silky rice noodles — explore our wide variety of noodle dishes inspired by Chinese and Southeast Asian traditions.</p>
+                    <div class="space-y-4">
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Dan Dan Noodles</span><span class="text-[#CA9C5E]">Rs.850</span></div><p class="text-white/50 text-sm">Spicy Sichuan style noodles with minced pork and preserved vegetables</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Beef Chow Fun</span><span class="text-[#CA9C5E]">Rs.950</span></div><p class="text-white/50 text-sm">Wide rice noodles stir-fried with tender beef and bean sprouts</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Pad Thai</span><span class="text-[#CA9C5E]">Rs.900</span></div><p class="text-white/50 text-sm">Thai stir-fried rice noodles with shrimp, egg, peanuts and lime</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Singapore Mei Fun</span><span class="text-[#CA9C5E]">Rs.880</span></div><p class="text-white/50 text-sm">Thin rice noodles with curry powder, shrimp and vegetables</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Drunken Noodles</span><span class="text-[#CA9C5E]">Rs.920</span></div><p class="text-white/50 text-sm">Wide egg noodles stir-fried with basil, chili and your choice of protein</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Ramen Tonkotsu</span><span class="text-[#CA9C5E]">Rs.1100</span></div><p class="text-white/50 text-sm">Rich pork bone broth served with chashu, soft egg and nori</p></div>
+                    </div>
+                    <p class="text-white/50 text-sm mt-4">*All prices are exclusive of GST & Service Charges.</p>
+                </div>
             </div>
-            <div class="menulist">
-                <h1>ChopStick Cusine's Noodles<br> Menu</h1>
-                <br>
-                <p>Effortless comfortable full leather lining. Effortless comfortable full <br> leather lining eye-catching unique detail</p>
-                <br>
-                    <h4>
-                        Pad Thai <sup>.................................................................................</sup>
-                        Rs.550
-                    </h4>
-                    <h4>
-                        Lo Mein
-                        <sup>.................................................................................</sup>
-                        Rs.645
-                    </h4>
-                    <h4>
-                        Spaghetti Bolognese
-                        <sup>.................................................................................</sup>
-                        Rs.645
-                    </h4>
-                    <h4>
-                        Ramen
-                        <sup>.................................................................................</sup>
-                        Rs.645
-                    </h4>
-                    <h4>
-                        Sriracha
-                        <sup>.................................................................................</sup>
-                        Rs.645
-                    </h4>
 
+            <div class="flex flex-col lg:flex-row-reverse gap-8">
+                <div class="lg:w-1/3"><img src="noodles2.jpg" alt="noodles2" class="w-full rounded-xl mb-4"><img src="noodles3.jpg" alt="noodles3" class="w-full rounded-xl"></div>
+                <div class="lg:w-2/3">
+                    <h2 class="text-3xl text-[#CA9C5E] font-bold mb-4">Hand-Pulled Noodles</h2>
+                    <div class="space-y-4 mb-8">
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Lamian Beef Noodles</span><span class="text-[#CA9C5E]">Rs.1050</span></div><p class="text-white/50 text-sm">Hand-pulled wheat noodles in rich beef broth with tender slices</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Chengdu Spicy Noodles</span><span class="text-[#CA9C5E]">Rs.920</span></div><p class="text-white/50 text-sm">Mala numbing sensation with house-made chili oil and Sichuan peppercorns</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Wonton Noodle Soup</span><span class="text-[#CA9C5E]">Rs.800</span></div><p class="text-white/50 text-sm">Delicate pork wontons floating in clear chicken broth</p></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Lo Mein Vegetables</span><span class="text-[#CA9C5E]">Rs.750</span></div><p class="text-white/50 text-sm">Soft wheat noodles tossed with seasonal vegetables in savory sauce</p></div>
+                    </div>
+                    <h2 class="text-3xl text-[#CA9C5E] font-bold mb-4">Noodles Add-Ons</h2>
+                    <div class="space-y-4">
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Extra Noodles</span><span class="text-[#CA9C5E]">Rs.200</span></div></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Extra Protein (Chicken/Beef/Shrimp)</span><span class="text-[#CA9C5E]">Rs.350</span></div></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Soft Boiled Egg</span><span class="text-[#CA9C5E]">Rs.150</span></div></div>
+                        <div class="border-b border-white/10 pb-2"><div class="flex justify-between"><span class="text-white">Extra Vegetables</span><span class="text-[#CA9C5E]">Rs.180</span></div></div>
+                    </div>
+                    <p class="text-white/50 text-sm mt-4">*All prices are exclusive of GST & Service Charges.</p>
+                </div>
             </div>
-        </div>
-        <!-- Chicken BBQ ENDED-->
+        </section>
+    </main>
 
-        <div class="line"></div>
-
-        <!-- MENU-2 -->
-        <div class="menu-detail-2">
-            <div style="    margin-left: 0px;" class="menulist">
-
-                <!-- BBQ BEEF ITEMS -->
-                <h1>Condonments</h1>
-                <br>
-                
-                    <h4>
-                        Soy Sauce
-                        <sup>.................................................................................</sup>
-                        Rs.1100
-                    </h4>
-                    <br>
-                    <h4>
-                        Hoisin Sauce
-                        <sup>.................................................................</sup>
-                        Rs.899
-                    </h4>
-                    <br>
-                    <h4>
-                        Chop Tastes
-                        <sup>.................................................................................</sup>
-                        Rs.1700
-                    </h4>
-                    <br>
-                    <h6>*All price are exclusive of GST & Service Charges.</h6>
-                    <br>
-            
-                
-                
-                
-             </div>
-
-            <div class="menu-image">
-                <img class="beef-img" style="    margin-right: 41px;
-                " src="download (1).jpeg" height="400px" width="500px" >
-            </div>
-        </div>
-        
-    </div>
-
-    
-    <footer class="section5">
-        <div class="sec5div1">
-            <img src="logo.png" alt=" logo">
-            <p class="sec5div1p">
-                ChopStick cuisine is a new perspective of food <br>
-                reaching out to all the foodies. A fusion cuisine <br>
-                restaurant, situated on Old Clifton road, block 5.<br>
-                Offering a peaceful ambience and tasty food to <br>
-                spend valuable time with your family.
-            </p>
-        </div>
-        <div class="sec5div2">
-            <p class="sec5div2p">
-                <a style="text-decoration: none; color: white;" href="our menu.html">OUR MENUS</a> <br>
-                <a style="text-decoration: none; color: white;"  href="reservation.html">RESERVATION</a> <br>
-                <a style="text-decoration: none; color: white;"  href="aboutus.html">ABOUT</a> <br>
-                <a style="text-decoration: none; color: white;"  href="Contact.html">CONTACT US </a><br>
-                <a style="text-decoration: none; color: white;"  href="career.html">CAREERS</a>
-            </p>
-        </div>
-        <div class="sec5div3">
-            <p class="copyright">
-                © Copyright ChopStick Cuisine <br>
-                All Right Reserved. Designed by Faisal Fayyaz
-            </p>
-            <div class="subp">
-                <p> Privacy Policy </p>
-                <p ><a style="color: white; text-decoration: none;" href="terms.html">Terms of use </a></p>
-            </div>
+    <footer class="bg-[#0b1517] border-t border-[#CA9C5E]/20 px-8 py-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div><img src="logo.png" alt="logo" class="h-16 mb-4"><p class="text-white/70 text-sm">ChopStick cuisine is a new perspective of food reaching out to all the foodies. A fusion cuisine restaurant, situated on Old Clifton road, block 5. Offering a peaceful ambience and tasty food to spend valuable time with your family.</p></div>
+            <div class="text-center"><p class="text-white/70"><a href="our menu.html" class="hover:text-[#CA9C5E]">OUR MENUS</a><br><a href="reservation.html" class="hover:text-[#CA9C5E]">RESERVATION</a><br><a href="aboutus.html" class="hover:text-[#CA9C5E]">ABOUT</a><br><a href="Contact.html" class="hover:text-[#CA9C5E]">CONTACT US</a><br><a href="career.html" class="hover:text-[#CA9C5E]">CAREERS</a></p></div>
+            <div class="text-right"><p class="text-white/50 text-sm mb-4">© Copyright Chopstick Cuisine<br>All Right Reserved. Designed by Faisal Fayyaz</p><a href="terms.html" class="text-white/50 text-xs hover:text-[#CA9C5E]">Terms of use</a></div>
         </div>
     </footer>
 
+    <script>document.getElementById('menu-btn').addEventListener('click', function(){document.getElementById('mobile-menu').classList.toggle('hidden');});</script>
 </body>
 </html>

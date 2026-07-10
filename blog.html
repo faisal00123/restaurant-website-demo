@@ -1,172 +1,295 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-        Privacy Policy
-    </title>
-    <link rel="stylesheet" href="blog.css">
+    <title>Blog - ChopStick Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Open+Sans:wght@300&display=swap"
-        rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#CA9C5E',
+                        dark: '#0b1517',
+                    },
+                    fontFamily: {
+                        agbalumo: ['Agbalumo', 'cursive'],
+                        opensans: ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
 </head>
 
-<body>
-    <header class="section1">
-        <div class="sec1div1-header ">
-            <img class="logoimg" src="logo.png" alt="pic">
-            <img class="homeleafright" src="home-leaf-right.webp" alt="leaf pic">
-        </div>
-        <div class="sec1div2-header ">
-            <div class="div2div1">
-                <p class="home"><a href="index.html">Home</a></p>
-                <p class="home"><a style="
-                        text-decoration: none;"
-                        href="aboutus.html">About</a></p>
-                <p class="menu-class">Our Menu
-                <ul class="menu-list">
-                    <li><a style="text-decoration: none;
-                        color: black;"  href="breakfast1.html">BREAKFAST</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;" href="lunch2.html">LUNCH</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;" href="starter.html">STARTER</a></li>
-                    <li><a style="color: black;
-                                text-decoration: none;" href="bbq.html">BBQ</a>
-                    </li>
-                    <li><a style="text-decoration: none;
-                        color: black;"  href="fast-food.html">FAST FOOD</a></li>
-                    <li><a style="text-decoration: none;
-                            color: black;"
-                            href="hotpot.html">HOTPOT</a></li>
-                            <li><a style="text-decoration: none;
-                                color: black;" href="staple.html">STAPLE</a></li>
-                            <li><a style="text-decoration: none;
-                                color: black;"  href="drinks.html">DRINKS</a></li>
-                    <li><a style="text-decoration: none;
-                        color: black;"  href="soup.html">SOUP</a></li>
-                        <li><a style="text-decoration: none;
-                            color: black;" href="dessert.html">DESSERTS</a></li>
-                            <li><a style="text-decoration: none;
-                                color: black;" href="noodles.html">NOODLES</a></li>
-                </ul>
-                </p>
-                <p class="home" style="    margin-left: 0px;
-                    "><a href="Contact.html">Contact</a></p>
-                <p class="policy1"><a style="
-                        text-decoration: none;"
-                        href="policy.html">Policies</a></p>
-                <p><a style="color: #CA9C5E;
-                            text-decoration: none;"  href="blog.html">Blog</a></p>
+<body class="bg-dark text-white font-opensans">
+
+    <!-- HEADER -->
+    <header class="bg-dark sticky top-0 z-50 border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html">
+                        <img class="h-16 w-auto" src="logo.png" alt="ChopStick Cuisine">
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-gold transition-colors font-medium">Home</a>
+                    <a href="aboutus.html" class="text-white hover:text-gold transition-colors font-medium">About</a>
+                    
+                    <!-- Menu Dropdown -->
+                    <div class="relative group">
+                        <button class="text-white hover:text-gold transition-colors font-medium flex items-center gap-1">
+                            Our Menu
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-dark border border-gold/30 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="breakfast1.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors rounded-t-lg">Breakfast</a>
+                            <a href="lunch2.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Lunch</a>
+                            <a href="starter.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Starter</a>
+                            <a href="bbq.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">BBQ</a>
+                            <a href="fast-food.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Fast Food</a>
+                            <a href="hotpot.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Hotpot</a>
+                            <a href="staple.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Staple</a>
+                            <a href="drinks.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Drinks</a>
+                            <a href="soup.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Soup</a>
+                            <a href="dessert.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors">Desserts</a>
+                            <a href="noodles.html" class="block px-4 py-3 text-white hover:text-dark hover:bg-gold transition-colors rounded-b-lg">Noodles</a>
+                        </div>
+                    </div>
+
+                    <a href="Contact.html" class="text-white hover:text-gold transition-colors font-medium">Contact</a>
+                    <a href="policy.html" class="text-white hover:text-gold transition-colors font-medium">Policies</a>
+                    <a href="blog.html" class="text-gold font-medium">Blog</a>
+                </nav>
+
+                <!-- Ice Cream Image -->
+                <div class="hidden lg:block">
+                    <img class="h-16 w-auto" src="icecream.png" alt="Ice Cream">
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
             </div>
         </div>
 
-        <div class="sec1div3 ">
-            <!-- <img class="rawpixel" src="image-from-rawpixel-id-2357383-png (1).webp" alt="rawpixel"> -->
-            <img class="icecream" src="icecream.png" alt="rawpixel">
-        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="lg:hidden hidden bg-dark border-t border-gold/20">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-white hover:text-gold transition-colors py-2">Home</a>
+                <a href="aboutus.html" class="block text-white hover:text-gold transition-colors py-2">About</a>
+                
+                <!-- Mobile Menu Dropdown -->
+                <div class="mobile-menu-dropdown">
+                    <button class="w-full flex items-center justify-between text-white hover:text-gold transition-colors py-2">
+                        Our Menu
+                        <svg class="w-5 h-5 transform transition-transform mobile-menu-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="mobile-submenu hidden pl-4 space-y-2 border-l-2 border-gold/30">
+                        <a href="breakfast1.html" class="block text-white/80 hover:text-gold transition-colors py-2">Breakfast</a>
+                        <a href="lunch2.html" class="block text-white/80 hover:text-gold transition-colors py-2">Lunch</a>
+                        <a href="starter.html" class="block text-white/80 hover:text-gold transition-colors py-2">Starter</a>
+                        <a href="bbq.html" class="block text-white/80 hover:text-gold transition-colors py-2">BBQ</a>
+                        <a href="fast-food.html" class="block text-white/80 hover:text-gold transition-colors py-2">Fast Food</a>
+                        <a href="hotpot.html" class="block text-white/80 hover:text-gold transition-colors py-2">Hotpot</a>
+                        <a href="staple.html" class="block text-white/80 hover:text-gold transition-colors py-2">Staple</a>
+                        <a href="drinks.html" class="block text-white/80 hover:text-gold transition-colors py-2">Drinks</a>
+                        <a href="soup.html" class="block text-white/80 hover:text-gold transition-colors py-2">Soup</a>
+                        <a href="dessert.html" class="block text-white/80 hover:text-gold transition-colors py-2">Desserts</a>
+                        <a href="noodles.html" class="block text-white/80 hover:text-gold transition-colors py-2">Noodles</a>
+                    </div>
+                </div>
 
+                <a href="Contact.html" class="block text-white hover:text-gold transition-colors py-2">Contact</a>
+                <a href="policy.html" class="block text-white hover:text-gold transition-colors py-2">Policies</a>
+                <a href="blog.html" class="block text-gold font-medium py-2">Blog</a>
+            </div>
+        </div>
     </header>
 
-    <div class="header">
-        <h3>
-            <center>HAVE THE BEST FOOD ANYTIME</center>
-        </h3>
-        <div style="    display: flex;
-        align-items: baseline;
-        justify-content: center;">
-            <div><img style="    width: 185px;
-                margin-right: 89px;
-                padding-bottom: 3px;" src="design.jpeg" alt=""></div>
-            <h2 style="font-size: 90px;
-            font-family: auto;
-            color: white;" class="headerheading">
-                <center>BLOG</center>
+    <!-- Mobile Menu Script -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Mobile dropdown toggle
+        document.querySelectorAll('.mobile-menu-dropdown').forEach(dropdown => {
+            const btn = dropdown.querySelector('button');
+            const submenu = dropdown.querySelector('.mobile-submenu');
+            const arrow = dropdown.querySelector('.mobile-menu-arrow');
+            
+            btn.addEventListener('click', () => {
+                submenu.classList.toggle('hidden');
+                arrow.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+
+    <!-- BLOG HEADER SECTION -->
+    <section class="bg-dark py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="text-gold text-lg md:text-xl tracking-[0.3em] uppercase mb-8 font-opensans">
+                HAVE THE BEST FOOD ANYTIME
+            </h3>
+            
+            <div class="flex items-center justify-center gap-4 md:gap-16 mb-8">
+                <img class="w-24 md:w-40 h-auto" src="design.jpeg" alt="Design decoration">
+                <h2 class="text-5xl md:text-7xl lg:text-8xl font-agbalumo text-white">BLOG</h2>
+                <img class="w-24 md:w-40 h-auto" src="design.jpeg" alt="Design decoration">
+            </div>
+            
+            <h4 class="text-white/80 text-lg md:text-xl">
+                Spice up the fun with ChopStick Cuisine and nourish your soul.
+            </h4>
+        </div>
+    </section>
+
+    <!-- BLOG CONTENT -->
+    <main class="bg-dark">
+
+        <!-- BLOG ENTRY 1 -->
+        <article class="max-w-4xl mx-auto px-4 py-16 border-b border-gold/10">
+            <h1 class="text-3xl md:text-4xl font-agbalumo text-gold text-center mb-12">
+                Wok This Way: A Culinary Odyssey Through Flavors of the Orient
+            </h1>
+            
+            <section class="mb-12">
+                <p class="text-white/90 text-lg leading-relaxed mb-6">
+                    Welcome to the virtual hub of taste sensations, where chopsticks meet creativity, and every bite tells a tale of culinary finesse. We present to you the gastronomic wonderland that is "Dragon Dynasty Delights" – your passport to an unforgettable journey through the heart of Chinese cuisine.
+                </p>
+            </section>
+        </article>
+
+        <!-- BLOG ENTRY 2 -->
+        <article class="max-w-4xl mx-auto px-4 py-16 border-b border-gold/10">
+            <h2 class="text-2xl md:text-3xl font-agbalumo text-gold mb-8">
+                The Dynasty Begins
             </h2>
-            <div><img style="    width: 185px;
-                margin-left: 89px;
-                padding-bottom: 3px;" src="design.jpeg" alt=""></div>
-        </div>
-        <h4>
-            <center>Spice up the fun with ChopStick Cusine and nourish your soul.</center>
-        </h4>
+            
+            <section>
+                <p class="text-white/90 text-lg leading-relaxed">
+                    Nestled in the heart of [Your City], Dragon Dynasty Delights is more than just a restaurant; it's a celebration of flavors that transcend borders. Our journey began with a vision – to bring the rich tapestry of Chinese culinary heritage to your table, one dish at a time.
+                </p>
+            </section>
+        </article>
 
-
-        <div class="menu-header">
-            <h2 class="menuheading">
-                <center></center>
+        <!-- BLOG ENTRY 3 -->
+        <article class="max-w-4xl mx-auto px-4 py-16 border-b border-gold/10">
+            <h2 class="text-2xl md:text-3xl font-agbalumo text-gold mb-8">
+                From Woks to Riches
             </h2>
-        </div>
-    </div>
+            
+            <section>
+                <p class="text-white/90 text-lg leading-relaxed">
+                    Our chefs are not mere cooks; they are culinary artisans, wielding their woks like magic wands to create symphonies of taste. The sizzle and aroma emanating from our kitchen are not just promises but a precursor to the feast that awaits you. Prepare your taste buds for a dance of flavors that will transport you straight to the bustling streets of Beijing.
+                </p>
+            </section>
+        </article>
 
-        <h1 style="    margin-top: 126px;"><center>Wok This Way: A Culinary Odyssey Through Flavors of the Orient</center></h1>
-      </header>
-      <section id="intro">
-        <p>Welcome to the virtual hub of taste sensations, where chopsticks meet creativity, and every bite tells a tale of culinary finesse. We present to you the gastronomic wonderland that is "Dragon Dynasty Delights" – your passport to an unforgettable journey through the heart of Chinese cuisine.</p>
-      </section>
-    
-      <section id="beginning">
-        <h2>The Dynasty Begins</h2>
-        <p>Nestled in the heart of [Your City], Dragon Dynasty Delights is more than just a restaurant; it's a celebration of flavors that transcend borders. Our journey began with a vision – to bring the rich tapestry of Chinese culinary heritage to your table, one dish at a time.</p>
-      </section>
-    
-      <section id="woks-to-riches">
-        <h2>From Woks to Riches</h2>
-        <p>Our chefs are not mere cooks; they are culinary artisans, wielding their woks like magic wands to create symphonies of taste. The sizzle and aroma emanating from our kitchen are not just promises but a precursor to the feast that awaits you. Prepare your taste buds for a dance of flavors that will transport you straight to the bustling streets of Beijing.</p>
-      </section>
-    
-      <section id="menu">
-        <h2>The Menu: A Symphony of Sensations</h2>
-        <p>Our menu is a carefully crafted masterpiece, blending traditional Chinese recipes with a contemporary twist. Indulge in the succulence of our Peking Duck, where crispy skin meets tender meat, or take a journey through the fragrant landscapes of our dim sum offerings – each dumpling a work of art.</p>
-        <p>For the spice enthusiasts, our Szechuan delights will set your taste buds ablaze, while our Cantonese delicacies promise a subtle dance of flavors that will leave you craving for more. And let's not forget our vegetarian offerings – a celebration of freshness and vibrancy that even carnivores can't resist.</p>
-      </section>
-    
-      <section id="website">
-        <h2>Dive into the Dragon's Den</h2>
-        <p>Explore the depths of our website, where every click is a step closer to gastronomic nirvana. Our online portal is not just a menu; it's a gateway to a world where culinary dreams come true. Browse through our photo gallery, tantalizing your senses with visual feasts of our dishes, and let our blog section be your guide to the latest trends and tales in the world of Chinese gastronomy.</p>
-      </section>
-    
-      <section id="delivery">
-        <h2>Dragon's Lair: Where Tradition Meets Technology</h2>
-        <p>In our quest to marry tradition with technology, we offer online ordering and delivery services. Whether you're planning a cozy night in or a grand feast with friends, Dragon Dynasty Delights will be at your doorstep, ready to transform your dining experience.</p>
-      </section>
+        <!-- BLOG ENTRY 4 -->
+        <article class="max-w-4xl mx-auto px-4 py-16 border-b border-gold/10">
+            <h2 class="text-2xl md:text-3xl font-agbalumo text-gold mb-8">
+                The Menu: A Symphony of Sensations
+            </h2>
+            
+            <section>
+                <p class="text-white/90 text-lg leading-relaxed mb-6">
+                    Our menu is a carefully crafted masterpiece, blending traditional Chinese recipes with a contemporary twist. Indulge in the succulence of our Peking Duck, where crispy skin meets tender meat, or take a journey through the fragrant landscapes of our dim sum offerings – each dumpling a work of art.
+                </p>
+                <p class="text-white/90 text-lg leading-relaxed">
+                    For the spice enthusiasts, our Szechuan delights will set your taste buds ablaze, while our Cantonese delicacies promise a subtle dance of flavors that will leave you craving for more. And let's not forget our vegetarian offerings – a celebration of freshness and vibrancy that even carnivores can't resist.
+                </p>
+            </section>
+        </article>
 
-    
+        <!-- BLOG ENTRY 5 -->
+        <article class="max-w-4xl mx-auto px-4 py-16 border-b border-gold/10">
+            <h2 class="text-2xl md:text-3xl font-agbalumo text-gold mb-8">
+                Dive into the Dragon's Den
+            </h2>
+            
+            <section>
+                <p class="text-white/90 text-lg leading-relaxed">
+                    Explore the depths of our website, where every click is a step closer to gastronomic nirvana. Our online portal is not just a menu; it's a gateway to a world where culinary dreams come true. Browse through our photo gallery, tantalizing your senses with visual feasts of our dishes, and let our blog section be your guide to the latest trends and tales in the world of Chinese gastronomy.
+                </p>
+            </section>
+        </article>
 
-    
+        <!-- BLOG ENTRY 6 -->
+        <article class="max-w-4xl mx-auto px-4 py-16">
+            <h2 class="text-2xl md:text-3xl font-agbalumo text-gold mb-8">
+                Dragon's Lair: Where Tradition Meets Technology
+            </h2>
+            
+            <section>
+                <p class="text-white/90 text-lg leading-relaxed">
+                    In our quest to marry tradition with technology, we offer online ordering and delivery services. Whether you're planning a cozy night in or a grand feast with friends, Dragon Dynasty Delights will be at your doorstep, ready to transform your dining experience.
+                </p>
+            </section>
+        </article>
 
-    <footer class="section5">
-        <div class="sec5div1">
-            <img src="logo.png" alt=" logo">
-            <p class="sec5div1p">
-                ChopStick cuisine is a new perspective of food <br>
-                reaching out to all the foodies. A fusion cuisine <br>
-                restaurant, situated on Old Clifton road, block 5.<br>
-                Offering a peaceful ambience and tasty food to <br>
-                spend valuable time with your family.
-            </p>
-        </div>
-        <div class="sec5div2">
-            <p class="sec5div2p">
-                <a style="text-decoration: none; color: white;" href="our menu.html">OUR MENUS</a> <br>
-                <a style="text-decoration: none; color: white;"  href="reservation.html">RESERVATION</a> <br>
-                <a style="text-decoration: none; color: white;"  href="aboutus.html">ABOUT</a> <br>
-                <a style="text-decoration: none; color: white;"  href="Contact.html">CONTACT US </a><br>
-                <a style="text-decoration: none; color: white;"  href="career.html">CAREERS</a>
-            </p>
-        </div>
-        <div class="sec5div3">
-            <p class="copyright">
-                © Copyright ChopStick Cuisine <br>
-                All Right Reserved. Designed by Faisal Fayyaz
-            <div class="subp">
-                <p> Privacy Policy </p>
-                <p ><a style="color: white; text-decoration: none;" href="terms.html">Terms of use </a></p>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+                
+                <!-- Logo & Description -->
+                <div>
+                    <img class="h-20 w-auto mb-6" src="logo.png" alt="ChopStick Cuisine">
+                    <p class="text-white/80 leading-relaxed">
+                        ChopStick cuisine is a new perspective of food reaching out to all the foodies. A fusion cuisine restaurant, situated on Old Clifton road, block 5. Offering a peaceful ambience and tasty food to spend valuable time with your family.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-gold text-xl font-agbalumo mb-6">Quick Links</h3>
+                    <nav class="space-y-3">
+                        <a href="our menu.html" class="block text-white/80 hover:text-gold transition-colors">Our Menus</a>
+                        <a href="reservation.html" class="block text-white/80 hover:text-gold transition-colors">Reservation</a>
+                        <a href="aboutus.html" class="block text-white/80 hover:text-gold transition-colors">About</a>
+                        <a href="Contact.html" class="block text-white/80 hover:text-gold transition-colors">Contact Us</a>
+                        <a href="career.html" class="block text-white/80 hover:text-gold transition-colors">Careers</a>
+                    </nav>
+                </div>
+                
+                <!-- Copyright -->
+                <div>
+                    <p class="text-white/80 mb-6">
+                        © Copyright ChopStick Cuisine<br>
+                        All Right Reserved. Designed by Faisal Fayyaz
+                    </p>
+                    <div class="space-y-2">
+                        <a href="policy.html" class="block text-white/60 hover:text-gold transition-colors text-sm">Privacy Policy</a>
+                        <a href="terms.html" class="block text-white/60 hover:text-gold transition-colors text-sm">Terms of Use</a>
+                    </div>
+                </div>
+                
             </div>
         </div>
     </footer>
+
 </body>
 
 </html>

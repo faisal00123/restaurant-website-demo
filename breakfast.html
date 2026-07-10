@@ -3,50 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chinese Resturant</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="./style.css">
+    <title>Breakfast - Chopstick Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-[#0b1517] text-white">
 
-<!-- NAVBAR  -->
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#"><img width="150px" src="./resturant_logo.png"></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Reservation</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Contact</a>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Our Menu
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-              <li><a class="dropdown-item" href="./breakfast.html">BreakFast</a></li>
-              <li><a class="dropdown-item" href="./lunch.html">Lunch</a></li>
-              <li><a class="dropdown-item" href="./hotpot.html">HotPot</a></li>
-            </ul>
-          </li>
-        </ul>
-      </div>
+    <!-- Mobile menu toggle -->
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+    <!-- Top bar: logo + hamburger (mobile) -->
+    <div class="flex items-center justify-between w-full px-6 py-4 lg:hidden relative z-50 bg-[#0b1517]/95">
+        <img src="./resturant_logo.png" alt="logo" class="h-16">
+        <label for="menu-toggle" class="cursor-pointer p-2">
+            <div class="space-y-1.5">
+                <span class="block w-8 h-1 bg-[#CA9C5E]"></span>
+                <span class="block w-8 h-1 bg-[#CA9C5E]"></span>
+                <span class="block w-8 h-1 bg-[#CA9C5E]"></span>
+            </div>
+        </label>
     </div>
-  </nav>
 
+    <!-- Mobile nav drawer -->
+    <div class="hidden peer-checked:block lg:hidden absolute top-20 left-0 w-full bg-[#0b1517]/98 z-40 border-t border-[#CA9C5E]/30">
+        <nav class="flex flex-col items-center py-6 space-y-4">
+            <a href="index.html" class="text-white hover:text-[#CA9C5E] text-lg transition-colors">Home</a>
+            <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] text-lg transition-colors">About</a>
+            <div class="relative group">
+                <span class="text-white text-lg cursor-pointer">Our Menu ▾</span>
+                <div class="hidden group-hover:block bg-white rounded-lg mt-2 py-2 min-w-[180px] text-center">
+                    <a href="breakfast1.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Breakfast</a>
+                    <a href="lunch2.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Lunch</a>
+                    <a href="starter.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Starter</a>
+                    <a href="bbq.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">BBQ</a>
+                    <a href="fast-food.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Fast Food</a>
+                    <a href="hotpot.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Hotpot</a>
+                    <a href="staple.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Staple</a>
+                    <a href="drinks.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Drinks</a>
+                    <a href="soup.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Soup</a>
+                    <a href="dessert.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Desserts</a>
+                    <a href="noodles.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Noodles</a>
+                </div>
+            </div>
+            <a href="Contact.html" class="text-white hover:text-[#CA9C5E] text-lg transition-colors">Contact</a>
+            <a href="policy.html" class="text-white hover:text-[#CA9C5E] text-lg transition-colors">Policies</a>
+            <a href="blog.html" class="text-white hover:text-[#CA9C5E] text-lg transition-colors">Blog</a>
+        </nav>
+    </div>
+
+    <!-- Desktop nav -->
+    <div class="hidden lg:flex items-center justify-center gap-8 py-4 bg-[#0b1517]">
+        <a href="index.html" class="text-white hover:text-[#CA9C5E] transition-colors">Home</a>
+        <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] transition-colors">About</a>
+        <a href="Contact.html" class="text-white hover:text-[#CA9C5E] transition-colors">Contact</a>
+        <a href="policy.html" class="text-white hover:text-[#CA9C5E] transition-colors">Policies</a>
+        <a href="blog.html" class="text-white hover:text-[#CA9C5E] transition-colors">Blog</a>
+        <div class="relative group">
+            <span class="text-white cursor-pointer hover:text-[#CA9C5E] transition-colors">Our Menu ▾</span>
+            <div class="hidden group-hover:block absolute top-full left-1/2 -translate-x-1/2 bg-white rounded-lg py-2 min-w-[180px] text-center z-50">
+                <a href="breakfast1.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Breakfast</a>
+                <a href="lunch2.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Lunch</a>
+                <a href="starter.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Starter</a>
+                <a href="bbq.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">BBQ</a>
+                <a href="fast-food.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Fast Food</a>
+                <a href="hotpot.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Hotpot</a>
+                <a href="staple.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Staple</a>
+                <a href="drinks.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Drinks</a>
+                <a href="soup.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Soup</a>
+                <a href="dessert.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Desserts</a>
+                <a href="noodles.html" class="block px-4 py-2 text-black hover:bg-[#CA9C5E] hover:text-white transition-colors">Noodles</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page content placeholder -->
+    <main class="text-center py-20">
+        <h1 class="text-4xl font-bold text-[#CA9C5E]">Breakfast Menu</h1>
+        <p class="text-white/70 mt-4">Explore our delicious breakfast options</p>
+    </main>
 
 </body>
 </html>
