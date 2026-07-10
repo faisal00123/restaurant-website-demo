@@ -1,288 +1,632 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Chopstick Cuisine</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style type="text/tailwindcss">
-        @theme {
-            --color-brand-gold: #CA9C5E;
-            --color-brand-dark: #0b1517;
-            --font-mono: 'Sometype Mono', monospace;
-            --font-roboto: 'Roboto Condensed', sans-serif;
-            --font-slab: 'Roboto Slab', serif;
-            --font-raleway: 'Raleway', sans-serif;
-        }
+      @theme {
+        --color-brand-gold: #ca9c5e;
+        --color-brand-dark: #0b1517;
+        --font-mono: "Sometype Mono", monospace;
+        --font-roboto: "Roboto Condensed", sans-serif;
+        --font-slab: "Roboto Slab", serif;
+        --font-raleway: "Raleway", sans-serif;
+      }
     </style>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@500&family=Roboto+Condensed:wght@300&family=Roboto+Slab&family=Raleway:wght@200&display=swap" rel="stylesheet">
-</head>
-<body class="bg-brand-dark text-white font-roboto overflow-x-hidden">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@500&family=Roboto+Condensed:wght@300&family=Roboto+Slab&family=Raleway:wght@200&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-brand-dark text-white font-roboto overflow-x-hidden">
     <!-- ============ HEADER / NAV ============ -->
-    <header class="relative min-h-screen flex flex-col lg:flex-row overflow-hidden">
+    <header
+      class="relative min-h-screen flex flex-col lg:flex-row overflow-hidden"
+    >
+      <!-- Mobile menu toggle -->
+      <input type="checkbox" id="menu-toggle" class="hidden peer" />
 
-        <!-- Mobile menu toggle -->
-        <input type="checkbox" id="menu-toggle" class="hidden peer">
+      <!-- Top bar: logo + hamburger (mobile) -->
+      <div
+        class="flex items-center justify-between w-full px-6 py-4 lg:hidden relative z-50 bg-brand-dark/95"
+      >
+        <img src="logo.png" alt="logo" class="h-16" />
+        <label for="menu-toggle" class="cursor-pointer p-2">
+          <div class="space-y-1.5">
+            <span class="block w-8 h-1 bg-brand-gold"></span>
+            <span class="block w-8 h-1 bg-brand-gold"></span>
+            <span class="block w-8 h-1 bg-brand-gold"></span>
+          </div>
+        </label>
+      </div>
 
-        <!-- Top bar: logo + hamburger (mobile) -->
-        <div class="flex items-center justify-between w-full px-6 py-4 lg:hidden relative z-50 bg-brand-dark/95">
-            <img src="logo.png" alt="logo" class="h-16">
-            <label for="menu-toggle" class="cursor-pointer p-2">
-                <div class="space-y-1.5">
-                    <span class="block w-8 h-1 bg-brand-gold"></span>
-                    <span class="block w-8 h-1 bg-brand-gold"></span>
-                    <span class="block w-8 h-1 bg-brand-gold"></span>
-                </div>
-            </label>
-        </div>
-
-        <!-- Mobile nav drawer (hidden by default, shown on toggle) -->
-        <div class="hidden peer-checked:block lg:hidden absolute top-20 left-0 w-full bg-brand-dark/98 z-40 border-t border-brand-gold/30">
-            <nav class="flex flex-col items-center py-6 space-y-4">
-                <a href="index.html" class="text-white hover:text-brand-gold text-lg transition-colors">Home</a>
-                <a href="aboutus.html" class="text-white hover:text-brand-gold text-lg transition-colors">About</a>
-                <!-- Mobile dropdown -->
-                <div class="relative group">
-                    <span class="text-white text-lg cursor-pointer">Our Menu ▾</span>
-                    <div class="hidden group-hover:block bg-white rounded-lg mt-2 py-2 min-w-[180px] text-center">
-                        <a href="breakfast1.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Breakfast</a>
-                        <a href="lunch2.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Lunch</a>
-                        <a href="starter.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Starter</a>
-                        <a href="bbq.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">BBQ</a>
-                        <a href="fast-food.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Fast Food</a>
-                        <a href="hotpot.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Hotpot</a>
-                        <a href="staple.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Staple</a>
-                        <a href="drinks.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Drinks</a>
-                        <a href="soup.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Soup</a>
-                        <a href="dessert.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Desserts</a>
-                        <a href="noodles.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Noodles</a>
-                    </div>
-                </div>
-                <a href="Contact.html" class="text-white hover:text-brand-gold text-lg transition-colors">Contact</a>
-                <a href="policy.html" class="text-white hover:text-brand-gold text-lg transition-colors">Policies</a>
-                <a href="blog.html" class="text-white hover:text-brand-gold text-lg transition-colors">Blog</a>
-            </nav>
-        </div>
-
-        <!-- Desktop: left decorative image -->
-        <div class="hidden lg:block lg:w-1/6 xl:w-[200px] relative flex-shrink-0">
-            <img src="home-leaf-right.webp" alt="leaf" class="absolute -left-20 top-8 h-80 xl:h-96 object-contain">
-        </div>
-
-        <!-- Desktop: center nav + hero -->
-        <div class="flex-1 flex flex-col items-center justify-start lg:items-center px-6 lg:px-0">
-            <!-- Logo centered -->
-            <div class="mt-6 lg:mt-8 mb-4 lg:mb-0">
-                <img src="logo.png" alt="logo" class="h-28 lg:h-36 xl:h-44 object-contain">
+      <!-- Mobile nav drawer (hidden by default, shown on toggle) -->
+      <div
+        class="hidden peer-checked:block lg:hidden absolute top-20 left-0 w-full bg-brand-dark/98 z-40 border-t border-brand-gold/30"
+      >
+        <nav class="flex flex-col items-center py-6 space-y-4">
+          <a
+            href="index.html"
+            class="text-white hover:text-brand-gold text-lg transition-colors"
+            >Home</a
+          >
+          <a
+            href="aboutus.html"
+            class="text-white hover:text-brand-gold text-lg transition-colors"
+            >About</a
+          >
+          <!-- Mobile dropdown -->
+          <div class="relative group">
+            <span class="text-white text-lg cursor-pointer">Our Menu ▾</span>
+            <div
+              class="hidden group-hover:block bg-white rounded-lg mt-2 py-2 min-w-[180px] text-center"
+            >
+              <a
+                href="breakfast1.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Breakfast</a
+              >
+              <a
+                href="lunch2.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Lunch</a
+              >
+              <a
+                href="starter.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Starter</a
+              >
+              <a
+                href="bbq.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >BBQ</a
+              >
+              <a
+                href="fast-food.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Fast Food</a
+              >
+              <a
+                href="hotpot.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Hotpot</a
+              >
+              <a
+                href="staple.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Staple</a
+              >
+              <a
+                href="drinks.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Drinks</a
+              >
+              <a
+                href="soup.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Soup</a
+              >
+              <a
+                href="dessert.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Desserts</a
+              >
+              <a
+                href="noodles.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Noodles</a
+              >
             </div>
+          </div>
+          <a
+            href="Contact.html"
+            class="text-white hover:text-brand-gold text-lg transition-colors"
+            >Contact</a
+          >
+          <a
+            href="policy.html"
+            class="text-white hover:text-brand-gold text-lg transition-colors"
+            >Policies</a
+          >
+          <a
+            href="blog.html"
+            class="text-white hover:text-brand-gold text-lg transition-colors"
+            >Blog</a
+          >
+        </nav>
+      </div>
 
-            <!-- Desktop nav -->
-            <nav class="hidden lg:flex items-center justify-center gap-6 xl:gap-10 mt-6 text-lg xl:text-xl text-white">
-                <a href="index.html" class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1">Home</a>
-                <a href="aboutus.html" class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1">About</a>
-                <!-- Dropdown -->
-                <div class="relative group">
-                    <span class="cursor-pointer hover:text-brand-gold transition-colors border-b-2 border-transparent group-hover:border-brand-gold pb-1 flex items-center gap-1">
-                        Our Menu
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                    </span>
-                    <div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-white rounded-xl py-2 min-w-[200px] shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                        <a href="breakfast1.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white rounded-t-xl transition-colors">Breakfast</a>
-                        <a href="lunch2.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Lunch</a>
-                        <a href="starter.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Starter</a>
-                        <a href="bbq.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">BBQ</a>
-                        <a href="fast-food.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Fast Food</a>
-                        <a href="hotpot.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Hotpot</a>
-                        <a href="staple.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Staple</a>
-                        <a href="drinks.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Drinks</a>
-                        <a href="soup.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Soup</a>
-                        <a href="dessert.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors">Desserts</a>
-                        <a href="noodles.html" class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white rounded-b-xl transition-colors">Noodles</a>
-                    </div>
-                </div>
-                <a href="Contact.html" class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1">Contact</a>
-                <a href="policy.html" class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1">Policies</a>
-                <a href="blog.html" class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1">Blog</a>
-            </nav>
+      <!-- Desktop: left decorative image -->
+      <div class="hidden lg:block lg:w-1/6 xl:w-[200px] relative flex-shrink-0">
+        <img
+          src="home-leaf-right.webp"
+          alt="leaf"
+          class="absolute -left-20 top-8 h-80 xl:h-96 object-contain"
+        />
+      </div>
 
-            <!-- Hero text -->
-            <div class="text-center mt-10 lg:mt-16 mb-8 px-4">
-                <p class="text-brand-gold text-base lg:text-xl tracking-widest uppercase mb-4 font-mono">Delicious and Nutritious</p>
-                <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold text-white leading-tight">
-                    Refill Your<br><span class="text-brand-gold">Tank</span>
-                </h1>
+      <!-- Desktop: center nav + hero -->
+      <div
+        class="flex-1 flex flex-col items-center justify-start lg:items-center px-6 lg:px-0"
+      >
+        <!-- Logo centered -->
+        <div class="mt-6 lg:mt-8 mb-4 lg:mb-0">
+          <img
+            src="logo.png"
+            alt="logo"
+            class="h-28 lg:h-36 xl:h-44 object-contain"
+          />
+        </div>
+
+        <!-- Desktop nav -->
+        <nav
+          class="hidden lg:flex items-center justify-center gap-6 xl:gap-10 mt-6 text-lg xl:text-xl text-white"
+        >
+          <a
+            href="index.html"
+            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
+            >Home</a
+          >
+          <a
+            href="aboutus.html"
+            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
+            >About</a
+          >
+          <!-- Dropdown -->
+          <div class="relative group">
+            <span
+              class="cursor-pointer hover:text-brand-gold transition-colors border-b-2 border-transparent group-hover:border-brand-gold pb-1 flex items-center gap-1"
+            >
+              Our Menu
+              <svg
+                class="w-4 h-4"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </span>
+            <div
+              class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-white rounded-xl py-2 min-w-[200px] shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+            >
+              <a
+                href="breakfast1.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white rounded-t-xl transition-colors"
+                >Breakfast</a
+              >
+              <a
+                href="lunch2.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Lunch</a
+              >
+              <a
+                href="starter.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Starter</a
+              >
+              <a
+                href="bbq.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >BBQ</a
+              >
+              <a
+                href="fast-food.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Fast Food</a
+              >
+              <a
+                href="hotpot.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Hotpot</a
+              >
+              <a
+                href="staple.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Staple</a
+              >
+              <a
+                href="drinks.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Drinks</a
+              >
+              <a
+                href="soup.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Soup</a
+              >
+              <a
+                href="dessert.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
+                >Desserts</a
+              >
+              <a
+                href="noodles.html"
+                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white rounded-b-xl transition-colors"
+                >Noodles</a
+              >
             </div>
-        </div>
+          </div>
+          <a
+            href="Contact.html"
+            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
+            >Contact</a
+          >
+          <a
+            href="policy.html"
+            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
+            >Policies</a
+          >
+          <a
+            href="blog.html"
+            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
+            >Blog</a
+          >
+        </nav>
 
-        <!-- Desktop: right decorative images -->
-        <div class="hidden lg:flex lg:w-1/6 xl:w-[200px] relative flex-shrink-0 items-start justify-end overflow-hidden">
-            <img src="image-from-rawpixel-id-2357383-png (1).webp" alt="rawpixel" class="relative -left-10 top-[-80px] h-[480px] xl:h-[540px] object-contain">
-            <img src="icecream.png" alt="icecream" class="absolute top-0 right-0 h-64 xl:h-80 object-contain">
+        <!-- Hero text -->
+        <div class="text-center mt-10 lg:mt-16 mb-8 px-4">
+          <p
+            class="text-brand-gold text-base lg:text-xl tracking-widest uppercase mb-4 font-mono"
+          >
+            Delicious and Nutritious
+          </p>
+          <h1
+            class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold text-white leading-tight"
+          >
+            Refill Your<br /><span class="text-brand-gold">Tank</span>
+          </h1>
         </div>
+      </div>
 
+      <!-- Desktop: right decorative images -->
+      <div
+        class="hidden lg:flex lg:w-1/6 xl:w-[200px] relative flex-shrink-0 items-start justify-end overflow-hidden"
+      >
+        <img
+          src="image-from-rawpixel-id-2357383-png (1).webp"
+          alt="rawpixel"
+          class="relative -left-10 top-[-80px] h-[480px] xl:h-[540px] object-contain"
+        />
+        <img
+          src="icecream.png"
+          alt="icecream"
+          class="absolute top-0 right-0 h-64 xl:h-80 object-contain"
+        />
+      </div>
     </header>
 
     <!-- ============ SECTION 2: MEAL CATEGORIES ============ -->
-    <section class="relative px-4 sm:px-6 lg:px-12 py-12 lg:py-16 bg-brand-dark overflow-hidden">
+    <section
+      class="relative px-4 sm:px-6 lg:px-12 py-12 lg:py-16 bg-brand-dark overflow-hidden"
+    >
+      <!-- Tagline -->
+      <div class="text-center mb-10 lg:mb-14 px-4">
+        <p
+          class="font-mono text-white text-sm sm:text-base lg:text-xl tracking-wide leading-relaxed"
+        >
+          When the going gets tough, the tough get grilling.<br />
+          Bringing heat to your meat. No one can compete with our meat.
+        </p>
+      </div>
 
-        <!-- Tagline -->
-        <div class="text-center mb-10 lg:mb-14 px-4">
-            <p class="font-mono text-white text-sm sm:text-base lg:text-xl tracking-wide leading-relaxed">
-                When the going gets tough, the tough get grilling.<br>
-                Bringing heat to your meat. No one can compete with our meat.
-            </p>
-        </div>
+      <!-- Cards grid -->
+      <div
+        class="flex flex-col sm:flex-row justify-center items-stretch gap-4 lg:gap-6 max-w-7xl mx-auto"
+      >
+        <a
+          href="breakfast1.html"
+          class="group flex-1 max-w-sm mx-auto sm:mx-0 w-full"
+        >
+          <div
+            class="relative overflow-hidden rounded-2xl border-2 border-transparent group-hover:border-brand-gold transition-all duration-300 shadow-lg group-hover:shadow-brand-gold/30 h-full"
+          >
+            <img
+              src="breakfast.jpeg"
+              alt="breakfast"
+              class="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+            ></div>
+            <div class="absolute bottom-4 left-4">
+              <h3 class="text-brand-gold text-2xl lg:text-3xl font-bold">
+                Breakfast
+              </h3>
+              <p class="text-white/80 text-sm mt-1">Start your day right</p>
+            </div>
+          </div>
+        </a>
 
-        <!-- Cards grid -->
-        <div class="flex flex-col sm:flex-row justify-center items-stretch gap-4 lg:gap-6 max-w-7xl mx-auto">
+        <a
+          href="lunch2.html"
+          class="group flex-1 max-w-sm mx-auto sm:mx-0 w-full"
+        >
+          <div
+            class="relative overflow-hidden rounded-2xl border-2 border-transparent group-hover:border-brand-gold transition-all duration-300 shadow-lg group-hover:shadow-brand-gold/30 h-full"
+          >
+            <img
+              src="lunch.jpeg"
+              alt="lunch"
+              class="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+            ></div>
+            <div class="absolute bottom-4 left-4">
+              <h3 class="text-brand-gold text-2xl lg:text-3xl font-bold">
+                Lunch
+              </h3>
+              <p class="text-white/80 text-sm mt-1">Mid-day delights</p>
+            </div>
+          </div>
+        </a>
 
-            <a href="breakfast1.html" class="group flex-1 max-w-sm mx-auto sm:mx-0 w-full">
-                <div class="relative overflow-hidden rounded-2xl border-2 border-transparent group-hover:border-brand-gold transition-all duration-300 shadow-lg group-hover:shadow-brand-gold/30 h-full">
-                    <img src="breakfast.jpeg" alt="breakfast" class="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-transform duration-500 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                    <div class="absolute bottom-4 left-4">
-                        <h3 class="text-brand-gold text-2xl lg:text-3xl font-bold">Breakfast</h3>
-                        <p class="text-white/80 text-sm mt-1">Start your day right</p>
-                    </div>
-                </div>
-            </a>
-
-            <a href="lunch2.html" class="group flex-1 max-w-sm mx-auto sm:mx-0 w-full">
-                <div class="relative overflow-hidden rounded-2xl border-2 border-transparent group-hover:border-brand-gold transition-all duration-300 shadow-lg group-hover:shadow-brand-gold/30 h-full">
-                    <img src="lunch.jpeg" alt="lunch" class="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-transform duration-500 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                    <div class="absolute bottom-4 left-4">
-                        <h3 class="text-brand-gold text-2xl lg:text-3xl font-bold">Lunch</h3>
-                        <p class="text-white/80 text-sm mt-1">Mid-day delights</p>
-                    </div>
-                </div>
-            </a>
-
-            <a href="hotpot.html" class="group flex-1 max-w-sm mx-auto sm:mx-0 w-full">
-                <div class="relative overflow-hidden rounded-2xl border-2 border-transparent group-hover:border-brand-gold transition-all duration-300 shadow-lg group-hover:shadow-brand-gold/30 h-full">
-                    <img src="hotpot.jpeg" alt="hotpot" class="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-transform duration-500 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                    <div class="absolute bottom-4 left-4">
-                        <h3 class="text-brand-gold text-2xl lg:text-3xl font-bold">Hotpot</h3>
-                        <p class="text-white/80 text-sm mt-1">Warm and flavorful</p>
-                    </div>
-                </div>
-            </a>
-
-        </div>
+        <a
+          href="hotpot.html"
+          class="group flex-1 max-w-sm mx-auto sm:mx-0 w-full"
+        >
+          <div
+            class="relative overflow-hidden rounded-2xl border-2 border-transparent group-hover:border-brand-gold transition-all duration-300 shadow-lg group-hover:shadow-brand-gold/30 h-full"
+          >
+            <img
+              src="hotpot.jpeg"
+              alt="hotpot"
+              class="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+            ></div>
+            <div class="absolute bottom-4 left-4">
+              <h3 class="text-brand-gold text-2xl lg:text-3xl font-bold">
+                Hotpot
+              </h3>
+              <p class="text-white/80 text-sm mt-1">Warm and flavorful</p>
+            </div>
+          </div>
+        </a>
+      </div>
     </section>
 
     <!-- ============ SECTION 3: ABOUT + RESERVATION ============ -->
-    <section class="relative px-4 sm:px-8 lg:px-16 py-16 lg:py-24 min-h-screen bg-brand-dark overflow-hidden">
+    <section
+      class="relative px-4 sm:px-8 lg:px-16 py-16 lg:py-24 min-h-screen bg-brand-dark overflow-hidden"
+    >
+      <!-- Heading -->
+      <div class="text-center mb-10 lg:mb-16 px-4">
+        <h2
+          class="font-mono text-brand-gold text-2xl sm:text-3xl lg:text-5xl xl:text-6xl leading-tight"
+        >
+          The Chopstick Cuisine is a premium taste<br class="hidden sm:block" />
+          that yearns to be savored, ground beef<br class="hidden sm:block" />
+          between your teeth
+        </h2>
+        <p
+          class="text-brand-gold text-lg lg:text-2xl xl:text-3xl uppercase tracking-widest mt-6 lg:mt-10"
+        >
+          Delight in every bite
+        </p>
+      </div>
 
-        <!-- Heading -->
-        <div class="text-center mb-10 lg:mb-16 px-4">
-            <h2 class="font-mono text-brand-gold text-2xl sm:text-3xl lg:text-5xl xl:text-6xl leading-tight">
-                The Chopstick Cuisine is a premium taste<br class="hidden sm:block">
-                that yearns to be savored, ground beef<br class="hidden sm:block">
-                between your teeth
-            </h2>
-            <p class="text-brand-gold text-lg lg:text-2xl xl:text-3xl uppercase tracking-widest mt-6 lg:mt-10">Delight in every bite</p>
+      <!-- Reservation card -->
+      <div class="max-w-5xl mx-auto mt-12 lg:mt-20">
+        <div
+          class="flex flex-col lg:flex-row items-center gap-0 rounded-3xl overflow-hidden shadow-2xl"
+        >
+          <!-- Text side -->
+          <div class="bg-[#1a1a1a] p-8 sm:p-10 lg:p-14 flex-1 w-full">
+            <h3
+              class="text-white text-3xl sm:text-4xl lg:text-6xl xl:text-7xl font-slab font-bold leading-tight mb-6"
+            >
+              Make An<br />Online<br />Reservation
+            </h3>
+            <p
+              class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl leading-relaxed mb-8"
+            >
+              When the going gets tough, the tough get grilling.<br
+                class="hidden sm:block"
+              />
+              Bringing heat to your meat. No one can compete<br
+                class="hidden sm:block"
+              />
+              with our meat.
+            </p>
+            <a
+              href="reservation.html"
+              class="inline-block border-2 border-brand-gold text-brand-gold px-8 py-3 lg:px-12 lg:py-4 text-lg lg:text-xl font-bold hover:bg-brand-gold hover:text-black transition-all duration-300 tracking-wider"
+            >
+              RESERVE NOW
+            </a>
+          </div>
+
+          <!-- Image side -->
+          <div class="flex-shrink-0 w-full lg:w-auto">
+            <img
+              src="assets/food/reservation/hero.jpg"
+              alt="reservation"
+              class="w-full lg:w-[460px] xl:w-[540px] h-64 sm:h-80 lg:h-full object-cover"
+            />
+          </div>
         </div>
+      </div>
 
-        <!-- Reservation card -->
-        <div class="max-w-5xl mx-auto mt-12 lg:mt-20">
-            <div class="flex flex-col lg:flex-row items-center gap-0 rounded-3xl overflow-hidden shadow-2xl">
-
-                <!-- Text side -->
-                <div class="bg-[#1a1a1a] p-8 sm:p-10 lg:p-14 flex-1 w-full">
-                    <h3 class="text-white text-3xl sm:text-4xl lg:text-6xl xl:text-7xl font-slab font-bold leading-tight mb-6">
-                        Make An<br>Online<br>Reservation
-                    </h3>
-                    <p class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl leading-relaxed mb-8">
-                        When the going gets tough, the tough get grilling.<br class="hidden sm:block">
-                        Bringing heat to your meat. No one can compete<br class="hidden sm:block">
-                        with our meat.
-                    </p>
-                    <a href="reservation.html" class="inline-block border-2 border-brand-gold text-brand-gold px-8 py-3 lg:px-12 lg:py-4 text-lg lg:text-xl font-bold hover:bg-brand-gold hover:text-black transition-all duration-300 tracking-wider">
-                        RESERVE NOW
-                    </a>
-                </div>
-
-                <!-- Image side -->
-                <div class="flex-shrink-0 w-full lg:w-auto">
-                    <img src="pin.jpeg" alt="reservation" class="w-full lg:w-[460px] xl:w-[540px] h-64 sm:h-80 lg:h-full object-cover">
-                </div>
-
-            </div>
+      <!-- Social section -->
+      <div
+        class="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16 mt-20 lg:mt-28"
+      >
+        <img
+          src="home-leaf-left.webp"
+          alt="leaf"
+          class="hidden lg:block h-72 xl:h-80 object-contain self-start mt-[-40px]"
+        />
+        <div class="text-center">
+          <p class="text-brand-gold text-xl lg:text-2xl mb-6 tracking-widest">
+            Follow Along
+          </p>
+          <div class="flex items-center justify-center gap-4 mb-6">
+            <img
+              src="fb.png"
+              alt="facebook"
+              class="h-12 w-12 rounded-xl hover:scale-110 transition-transform cursor-pointer"
+            />
+            <img
+              src="insta.jpeg"
+              alt="instagram"
+              class="h-12 w-12 rounded-xl hover:scale-110 transition-transform cursor-pointer"
+            />
+          </div>
+          <div class="flex items-center justify-center gap-6">
+            <img src="design.jpeg" alt="design" class="h-8" />
+            <p
+              class="text-brand-gold text-2xl lg:text-4xl font-light animate-pulse"
+            >
+              @Chopstick Cuisine
+            </p>
+            <img src="design.jpeg" alt="design" class="h-8" />
+          </div>
         </div>
-
-        <!-- Social section -->
-        <div class="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16 mt-20 lg:mt-28">
-            <img src="home-leaf-left.webp" alt="leaf" class="hidden lg:block h-72 xl:h-80 object-contain self-start mt-[-40px]">
-            <div class="text-center">
-                <p class="text-brand-gold text-xl lg:text-2xl mb-6 tracking-widest">Follow Along</p>
-                <div class="flex items-center justify-center gap-4 mb-6">
-                    <img src="fb.png" alt="facebook" class="h-12 w-12 rounded-xl hover:scale-110 transition-transform cursor-pointer">
-                    <img src="insta.jpeg" alt="instagram" class="h-12 w-12 rounded-xl hover:scale-110 transition-transform cursor-pointer">
-                </div>
-                <div class="flex items-center justify-center gap-6">
-                    <img src="design.jpeg" alt="design" class="h-8">
-                    <p class="text-brand-gold text-2xl lg:text-4xl font-light animate-pulse">@Chopstick Cuisine</p>
-                    <img src="design.jpeg" alt="design" class="h-8">
-                </div>
-            </div>
-            <img src="image-from-rawpixel-id-2353079-png-1.webp" alt="leaf" class="hidden lg:block h-80 xl:h-96 object-contain self-end">
-        </div>
+        <img
+          src="image-from-rawpixel-id-2353079-png-1.webp"
+          alt="leaf"
+          class="hidden lg:block h-80 xl:h-96 object-contain self-end"
+        />
+      </div>
     </section>
 
     <!-- ============ SECTION 4: GALLERY ============ -->
     <section class="px-4 sm:px-8 lg:px-16 py-12 lg:py-20 bg-brand-dark">
-        <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-5 max-w-7xl mx-auto">
-            <div class="rounded-2xl overflow-hidden shadow-lg"><img src="01.jpg" alt="food" class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"></div>
-            <div class="rounded-2xl overflow-hidden shadow-lg"><img src="02.jpg" alt="food" class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"></div>
-            <div class="rounded-2xl overflow-hidden shadow-lg col-span-2 lg:col-span-1"><img src="03.jpg" alt="food" class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"></div>
-            <div class="rounded-2xl overflow-hidden shadow-lg col-span-2 lg:col-span-2"><img src="04.jpg" alt="food" class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"></div>
-            <div class="rounded-2xl overflow-hidden shadow-lg"><img src="05.jpg" alt="food" class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"></div>
-            <div class="rounded-2xl overflow-hidden shadow-lg"><img src="06.jpg" alt="food" class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"></div>
+      <div
+        class="grid grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-5 max-w-7xl mx-auto"
+      >
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img
+            src="01.jpg"
+            alt="food"
+            class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"
+          />
         </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img
+            src="02.jpg"
+            alt="food"
+            class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg col-span-2 lg:col-span-1"
+        >
+          <img
+            src="03.jpg"
+            alt="food"
+            class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg col-span-2 lg:col-span-2"
+        >
+          <img
+            src="04.jpg"
+            alt="food"
+            class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img
+            src="05.jpg"
+            alt="food"
+            class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img
+            src="06.jpg"
+            alt="food"
+            class="w-full h-48 sm:h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+      </div>
     </section>
 
     <!-- ============ FOOTER ============ -->
-    <footer class="flex flex-col lg:flex-row bg-brand-dark border-t border-brand-gold/20 px-8 lg:px-16 py-12 lg:py-0">
+    <footer
+      class="flex flex-col lg:flex-row bg-brand-dark border-t border-brand-gold/20 px-8 lg:px-16 py-12 lg:py-0"
+    >
+      <!-- Col 1 -->
+      <div
+        class="lg:w-1/3 lg:border-r border-brand-gold/20 pb-10 lg:pb-0 flex flex-col items-center lg:items-start lg:pl-8 xl:pl-16"
+      >
+        <img src="logo.png" alt="logo" class="h-28 lg:h-36 mb-6" />
+        <p
+          class="text-white/70 text-sm lg:text-base leading-relaxed text-center lg:text-left max-w-xs font-raleway"
+        >
+          Chopstick Cuisine is a new perspective of food reaching out to all the
+          foodies. A fusion cuisine restaurant, situated on Old Clifton road,
+          block 5. Offering a peaceful ambience and tasty food to spend valuable
+          time with your family.
+        </p>
+      </div>
 
-        <!-- Col 1 -->
-        <div class="lg:w-1/3 lg:border-r border-brand-gold/20 pb-10 lg:pb-0 flex flex-col items-center lg:items-start lg:pl-8 xl:pl-16">
-            <img src="logo.png" alt="logo" class="h-28 lg:h-36 mb-6">
-            <p class="text-white/70 text-sm lg:text-base leading-relaxed text-center lg:text-left max-w-xs font-raleway">
-                Chopstick Cuisine is a new perspective of food reaching out to all the foodies.
-                A fusion cuisine restaurant, situated on Old Clifton road, block 5.
-                Offering a peaceful ambience and tasty food to spend valuable time with your family.
-            </p>
+      <!-- Col 2 -->
+      <div
+        class="lg:w-1/3 lg:border-r border-brand-gold/20 py-10 lg:py-0 flex flex-col items-center"
+      >
+        <nav class="space-y-4 text-center">
+          <a
+            href="our menu.html"
+            class="block text-white hover:text-brand-gold transition-colors text-lg"
+            >Our Menus</a
+          >
+          <a
+            href="reservation.html"
+            class="block text-white hover:text-brand-gold transition-colors text-lg"
+            >Reservation</a
+          >
+          <a
+            href="aboutus.html"
+            class="block text-white hover:text-brand-gold transition-colors text-lg"
+            >About</a
+          >
+          <a
+            href="Contact.html"
+            class="block text-white hover:text-brand-gold transition-colors text-lg"
+            >Contact Us</a
+          >
+          <a
+            href="career.html"
+            class="block text-white hover:text-brand-gold transition-colors text-lg"
+            >Careers</a
+          >
+        </nav>
+      </div>
+
+      <!-- Col 3 -->
+      <div
+        class="lg:w-1/3 py-10 lg:py-0 flex flex-col items-center lg:items-start xl:pl-12"
+      >
+        <p
+          class="text-white/50 text-sm leading-relaxed mb-6 font-raleway text-center lg:text-left"
+        >
+          © Copyright Chopstick Cuisine<br />
+          All Right Reserved. Designed by Faisal Fayyaz
+        </p>
+        <div class="flex gap-6 text-white/50 text-xs">
+          <a href="policy.html" class="hover:text-brand-gold transition-colors"
+            >Privacy Policy</a
+          >
+          <a href="terms.html" class="hover:text-brand-gold transition-colors"
+            >Terms of use</a
+          >
         </div>
-
-        <!-- Col 2 -->
-        <div class="lg:w-1/3 lg:border-r border-brand-gold/20 py-10 lg:py-0 flex flex-col items-center">
-            <nav class="space-y-4 text-center">
-                <a href="our menu.html" class="block text-white hover:text-brand-gold transition-colors text-lg">Our Menus</a>
-                <a href="reservation.html" class="block text-white hover:text-brand-gold transition-colors text-lg">Reservation</a>
-                <a href="aboutus.html" class="block text-white hover:text-brand-gold transition-colors text-lg">About</a>
-                <a href="Contact.html" class="block text-white hover:text-brand-gold transition-colors text-lg">Contact Us</a>
-                <a href="career.html" class="block text-white hover:text-brand-gold transition-colors text-lg">Careers</a>
-            </nav>
-        </div>
-
-        <!-- Col 3 -->
-        <div class="lg:w-1/3 py-10 lg:py-0 flex flex-col items-center lg:items-start xl:pl-12">
-            <p class="text-white/50 text-sm leading-relaxed mb-6 font-raleway text-center lg:text-left">
-                © Copyright Chopstick Cuisine<br>
-                All Right Reserved. Designed by Faisal Fayyaz
-            </p>
-            <div class="flex gap-6 text-white/50 text-xs">
-                <a href="policy.html" class="hover:text-brand-gold transition-colors">Privacy Policy</a>
-                <a href="terms.html" class="hover:text-brand-gold transition-colors">Terms of use</a>
-            </div>
-        </div>
-
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
