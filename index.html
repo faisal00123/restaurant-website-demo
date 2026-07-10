@@ -24,284 +24,206 @@
   </head>
   <body class="bg-brand-dark text-white font-roboto overflow-x-hidden">
     <!-- ============ HEADER / NAV ============ -->
-    <header
-      class="relative min-h-screen flex flex-col lg:flex-row overflow-hidden"
-    >
-      <!-- Mobile menu toggle -->
-      <input type="checkbox" id="menu-toggle" class="hidden peer" />
 
-      <!-- Top bar: logo + hamburger (mobile) -->
-      <div
-        class="flex items-center justify-between w-full px-6 py-4 lg:hidden relative z-50 bg-brand-dark/95"
-      >
-        <img src="logo.png" alt="logo" class="h-16" />
-        <label for="menu-toggle" class="cursor-pointer p-2">
-          <div class="space-y-1.5">
-            <span class="block w-8 h-1 bg-brand-gold"></span>
-            <span class="block w-8 h-1 bg-brand-gold"></span>
-            <span class="block w-8 h-1 bg-brand-gold"></span>
+    <!-- HEADER -->
+    <header class="bg-[#0b1517]">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <!-- Logo -->
+          <div class="flex-shrink-0">
+            <img class="h-16" src="logo.png" alt="Chopstick Cuisine Logo" />
           </div>
-        </label>
-      </div>
 
-      <!-- Mobile nav drawer (hidden by default, shown on toggle) -->
-      <div
-        class="hidden peer-checked:block lg:hidden absolute top-20 left-0 w-full bg-brand-dark/98 z-40 border-t border-brand-gold/30"
-      >
-        <nav class="flex flex-col items-center py-6 space-y-4">
-          <a
-            href="index.html"
-            class="text-white hover:text-brand-gold text-lg transition-colors"
-            >Home</a
-          >
-          <a
-            href="aboutus.html"
-            class="text-white hover:text-brand-gold text-lg transition-colors"
-            >About</a
-          >
-          <!-- Mobile dropdown -->
-          <div class="relative group">
-            <span class="text-white text-lg cursor-pointer">Our Menu ▾</span>
-            <div
-              class="hidden group-hover:block bg-white rounded-lg mt-2 py-2 min-w-[180px] text-center"
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Home</a
             >
-              <a
-                href="breakfast1.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Breakfast</a
+            <a
+              href="aboutus.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >About</a
+            >
+
+            <!-- Menu Dropdown -->
+            <div class="relative group">
+              <a href="#" class="text-[#CA9C5E] font-medium">Our Menu</a>
+              <div
+                class="absolute left-0 mt-2 w-48 bg-[#0b1517] border border-[#CA9C5E] rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
               >
-              <a
-                href="lunch2.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Lunch</a
-              >
-              <a
-                href="starter.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Starter</a
-              >
-              <a
-                href="bbq.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >BBQ</a
-              >
-              <a
-                href="fast-food.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Fast Food</a
-              >
-              <a
-                href="hotpot.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Hotpot</a
-              >
-              <a
-                href="staple.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Staple</a
-              >
-              <a
-                href="drinks.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Drinks</a
-              >
-              <a
-                href="soup.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Soup</a
-              >
-              <a
-                href="dessert.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Desserts</a
-              >
-              <a
-                href="noodles.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Noodles</a
-              >
+                <a
+                  href="breakfast1.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Breakfast</a
+                >
+                <a
+                  href="lunch2.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Lunch</a
+                >
+                <a
+                  href="starter.html"
+                  class="block px-4 py-2 text-[#CA9C5E] hover:bg-gray-900"
+                  >Starter</a
+                >
+                <a
+                  href="bbq.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >BBQ</a
+                >
+                <a
+                  href="fast-food.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Fast Food</a
+                >
+                <a
+                  href="hotpot.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Hotpot</a
+                >
+                <a
+                  href="staple.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Staple</a
+                >
+                <a
+                  href="drinks.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Drinks</a
+                >
+                <a
+                  href="soup.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Soup</a
+                >
+                <a
+                  href="dessert.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Desserts</a
+                >
+                <a
+                  href="noodles.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Noodles</a
+                >
+              </div>
             </div>
-          </div>
-          <a
-            href="Contact.html"
-            class="text-white hover:text-brand-gold text-lg transition-colors"
-            >Contact</a
-          >
-          <a
-            href="policy.html"
-            class="text-white hover:text-brand-gold text-lg transition-colors"
-            >Policies</a
-          >
-          <a
-            href="blog.html"
-            class="text-white hover:text-brand-gold text-lg transition-colors"
-            >Blog</a
-          >
-        </nav>
-      </div>
 
-      <!-- Desktop: left decorative image -->
-      <div class="hidden lg:block lg:w-1/6 xl:w-[200px] relative flex-shrink-0">
-        <img
-          src="home-leaf-right.webp"
-          alt="leaf"
-          class="absolute -left-20 top-8 h-80 xl:h-96 object-contain"
-        />
-      </div>
+            <a
+              href="Contact.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Contact</a
+            >
+            <a
+              href="policy.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Policies</a
+            >
+            <a
+              href="blog.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Blog</a
+            >
+          </nav>
 
-      <!-- Desktop: center nav + hero -->
-      <div
-        class="flex-1 flex flex-col items-center justify-start lg:items-center px-6 lg:px-0"
-      >
-        <!-- Logo centered -->
-        <div class="mt-6 lg:mt-8 mb-4 lg:mb-0">
-          <img
-            src="logo.png"
-            alt="logo"
-            class="h-28 lg:h-36 xl:h-44 object-contain"
-          />
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
         </div>
 
-        <!-- Desktop nav -->
-        <nav
-          class="hidden lg:flex items-center justify-center gap-6 xl:gap-10 mt-6 text-lg xl:text-xl text-white"
-        >
-          <a
-            href="index.html"
-            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
-            >Home</a
-          >
-          <a
-            href="aboutus.html"
-            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
-            >About</a
-          >
-          <!-- Dropdown -->
-          <div class="relative group">
-            <span
-              class="cursor-pointer hover:text-brand-gold transition-colors border-b-2 border-transparent group-hover:border-brand-gold pb-1 flex items-center gap-1"
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden pb-4">
+          <nav class="flex flex-col space-y-2">
+            <a href="index.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Home</a
             >
-              Our Menu
-              <svg
-                class="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M19 9l-7 7-7-7"
-                />
-              </svg>
-            </span>
-            <div
-              class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-white rounded-xl py-2 min-w-[200px] shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+            <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >About</a
             >
-              <a
-                href="breakfast1.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white rounded-t-xl transition-colors"
-                >Breakfast</a
-              >
-              <a
-                href="lunch2.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Lunch</a
-              >
-              <a
-                href="starter.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Starter</a
-              >
-              <a
-                href="bbq.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >BBQ</a
-              >
-              <a
-                href="fast-food.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Fast Food</a
-              >
-              <a
-                href="hotpot.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Hotpot</a
-              >
-              <a
-                href="staple.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Staple</a
-              >
-              <a
-                href="drinks.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Drinks</a
-              >
-              <a
-                href="soup.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Soup</a
-              >
-              <a
-                href="dessert.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white transition-colors"
-                >Desserts</a
-              >
-              <a
-                href="noodles.html"
-                class="block px-4 py-2 text-black hover:bg-brand-gold hover:text-white rounded-b-xl transition-colors"
-                >Noodles</a
-              >
+            <div class="py-2">
+              <span class="text-[#CA9C5E] font-medium">Our Menu</span>
+              <div class="pl-4 mt-2 space-y-1">
+                <a
+                  href="breakfast1.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Breakfast</a
+                >
+                <a
+                  href="lunch2.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Lunch</a
+                >
+                <a href="starter.html" class="block text-[#CA9C5E] py-1"
+                  >Starter</a
+                >
+                <a
+                  href="bbq.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >BBQ</a
+                >
+                <a
+                  href="fast-food.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Fast Food</a
+                >
+                <a
+                  href="hotpot.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Hotpot</a
+                >
+                <a
+                  href="staple.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Staple</a
+                >
+                <a
+                  href="drinks.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Drinks</a
+                >
+                <a
+                  href="soup.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Soup</a
+                >
+                <a
+                  href="dessert.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Desserts</a
+                >
+                <a
+                  href="noodles.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Noodles</a
+                >
+              </div>
             </div>
-          </div>
-          <a
-            href="Contact.html"
-            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
-            >Contact</a
-          >
-          <a
-            href="policy.html"
-            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
-            >Policies</a
-          >
-          <a
-            href="blog.html"
-            class="hover:text-brand-gold transition-colors border-b-2 border-transparent hover:border-brand-gold pb-1"
-            >Blog</a
-          >
-        </nav>
-
-        <!-- Hero text -->
-        <div class="text-center mt-10 lg:mt-16 mb-8 px-4">
-          <p
-            class="text-brand-gold text-base lg:text-xl tracking-widest uppercase mb-4 font-mono"
-          >
-            Delicious and Nutritious
-          </p>
-          <h1
-            class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold text-white leading-tight"
-          >
-            Refill Your<br /><span class="text-brand-gold">Tank</span>
-          </h1>
+            <a href="Contact.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Contact</a
+            >
+            <a href="policy.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Policies</a
+            >
+            <a href="blog.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Blog</a
+            >
+          </nav>
         </div>
-      </div>
-
-      <!-- Desktop: right decorative images -->
-      <div
-        class="hidden lg:flex lg:w-1/6 xl:w-[200px] relative flex-shrink-0 items-start justify-end overflow-hidden"
-      >
-        <img
-          src="image-from-rawpixel-id-2357383-png (1).webp"
-          alt="rawpixel"
-          class="relative -left-10 top-[-80px] h-[480px] xl:h-[540px] object-contain"
-        />
-        <img
-          src="icecream.png"
-          alt="icecream"
-          class="absolute top-0 right-0 h-64 xl:h-80 object-contain"
-        />
       </div>
     </header>
 
@@ -628,5 +550,15 @@
         </div>
       </div>
     </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
   </body>
 </html>

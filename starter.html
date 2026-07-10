@@ -1,349 +1,622 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Starters - Chopstick Cuisine</title>
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
+  </head>
 
-<body class="bg-[#0b1517]">
-
+  <body class="bg-[#0b1517]">
     <!-- HEADER -->
     <header class="bg-[#0b1517]">
-        <div class="max-w-7xl mx-auto px-4">
-            <div class="flex items-center justify-between py-4">
-                <!-- Logo -->
-                <div class="flex-shrink-0">
-                    <img class="h-16" src="logo.png" alt="Chopstick Cuisine Logo">
-                </div>
-                
-                <!-- Desktop Navigation -->
-                <nav class="hidden lg:flex items-center space-x-8">
-                    <a href="index.html" class="text-white hover:text-[#CA9C5E] transition-colors">Home</a>
-                    <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] transition-colors">About</a>
-                    
-                    <!-- Menu Dropdown -->
-                    <div class="relative group">
-                        <a href="#" class="text-[#CA9C5E] font-medium">Our Menu</a>
-                        <div class="absolute left-0 mt-2 w-48 bg-[#0b1517] border border-[#CA9C5E] rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                            <a href="breakfast1.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Breakfast</a>
-                            <a href="lunch2.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Lunch</a>
-                            <a href="starter.html" class="block px-4 py-2 text-[#CA9C5E] hover:bg-gray-900">Starter</a>
-                            <a href="bbq.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">BBQ</a>
-                            <a href="fast-food.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Fast Food</a>
-                            <a href="hotpot.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Hotpot</a>
-                            <a href="staple.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Staple</a>
-                            <a href="drinks.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Drinks</a>
-                            <a href="soup.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Soup</a>
-                            <a href="dessert.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Desserts</a>
-                            <a href="noodles.html" class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900">Noodles</a>
-                        </div>
-                    </div>
-                    
-                    <a href="Contact.html" class="text-white hover:text-[#CA9C5E] transition-colors">Contact</a>
-                    <a href="policy.html" class="text-white hover:text-[#CA9C5E] transition-colors">Policies</a>
-                    <a href="blog.html" class="text-white hover:text-[#CA9C5E] transition-colors">Blog</a>
-                </nav>
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <!-- Logo -->
+          <div class="flex-shrink-0">
+            <img class="h-16" src="logo.png" alt="Chopstick Cuisine Logo" />
+          </div>
 
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                    </svg>
-                </button>
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Home</a
+            >
+            <a
+              href="aboutus.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >About</a
+            >
+
+            <!-- Menu Dropdown -->
+            <div class="relative group">
+              <a href="#" class="text-[#CA9C5E] font-medium">Our Menu</a>
+              <div
+                class="absolute left-0 mt-2 w-48 bg-[#0b1517] border border-[#CA9C5E] rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+              >
+                <a
+                  href="breakfast1.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Breakfast</a
+                >
+                <a
+                  href="lunch2.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Lunch</a
+                >
+                <a
+                  href="starter.html"
+                  class="block px-4 py-2 text-[#CA9C5E] hover:bg-gray-900"
+                  >Starter</a
+                >
+                <a
+                  href="bbq.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >BBQ</a
+                >
+                <a
+                  href="fast-food.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Fast Food</a
+                >
+                <a
+                  href="hotpot.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Hotpot</a
+                >
+                <a
+                  href="staple.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Staple</a
+                >
+                <a
+                  href="drinks.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Drinks</a
+                >
+                <a
+                  href="soup.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Soup</a
+                >
+                <a
+                  href="dessert.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Desserts</a
+                >
+                <a
+                  href="noodles.html"
+                  class="block px-4 py-2 text-white hover:text-[#CA9C5E] hover:bg-gray-900"
+                  >Noodles</a
+                >
+              </div>
             </div>
 
-            <!-- Mobile Menu -->
-            <div id="mobile-menu" class="hidden lg:hidden pb-4">
-                <nav class="flex flex-col space-y-2">
-                    <a href="index.html" class="text-white hover:text-[#CA9C5E] py-2">Home</a>
-                    <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] py-2">About</a>
-                    <div class="py-2">
-                        <span class="text-[#CA9C5E] font-medium">Our Menu</span>
-                        <div class="pl-4 mt-2 space-y-1">
-                            <a href="breakfast1.html" class="block text-white hover:text-[#CA9C5E] py-1">Breakfast</a>
-                            <a href="lunch2.html" class="block text-white hover:text-[#CA9C5E] py-1">Lunch</a>
-                            <a href="starter.html" class="block text-[#CA9C5E] py-1">Starter</a>
-                            <a href="bbq.html" class="block text-white hover:text-[#CA9C5E] py-1">BBQ</a>
-                            <a href="fast-food.html" class="block text-white hover:text-[#CA9C5E] py-1">Fast Food</a>
-                            <a href="hotpot.html" class="block text-white hover:text-[#CA9C5E] py-1">Hotpot</a>
-                            <a href="staple.html" class="block text-white hover:text-[#CA9C5E] py-1">Staple</a>
-                            <a href="drinks.html" class="block text-white hover:text-[#CA9C5E] py-1">Drinks</a>
-                            <a href="soup.html" class="block text-white hover:text-[#CA9C5E] py-1">Soup</a>
-                            <a href="dessert.html" class="block text-white hover:text-[#CA9C5E] py-1">Desserts</a>
-                            <a href="noodles.html" class="block text-white hover:text-[#CA9C5E] py-1">Noodles</a>
-                        </div>
-                    </div>
-                    <a href="Contact.html" class="text-white hover:text-[#CA9C5E] py-2">Contact</a>
-                    <a href="policy.html" class="text-white hover:text-[#CA9C5E] py-2">Policies</a>
-                    <a href="blog.html" class="text-white hover:text-[#CA9C5E] py-2">Blog</a>
-                </nav>
-            </div>
+            <a
+              href="Contact.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Contact</a
+            >
+            <a
+              href="policy.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Policies</a
+            >
+            <a
+              href="blog.html"
+              class="text-white hover:text-[#CA9C5E] transition-colors"
+              >Blog</a
+            >
+          </nav>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
         </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden pb-4">
+          <nav class="flex flex-col space-y-2">
+            <a href="index.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Home</a
+            >
+            <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >About</a
+            >
+            <div class="py-2">
+              <span class="text-[#CA9C5E] font-medium">Our Menu</span>
+              <div class="pl-4 mt-2 space-y-1">
+                <a
+                  href="breakfast1.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Breakfast</a
+                >
+                <a
+                  href="lunch2.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Lunch</a
+                >
+                <a href="starter.html" class="block text-[#CA9C5E] py-1"
+                  >Starter</a
+                >
+                <a
+                  href="bbq.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >BBQ</a
+                >
+                <a
+                  href="fast-food.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Fast Food</a
+                >
+                <a
+                  href="hotpot.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Hotpot</a
+                >
+                <a
+                  href="staple.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Staple</a
+                >
+                <a
+                  href="drinks.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Drinks</a
+                >
+                <a
+                  href="soup.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Soup</a
+                >
+                <a
+                  href="dessert.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Desserts</a
+                >
+                <a
+                  href="noodles.html"
+                  class="block text-white hover:text-[#CA9C5E] py-1"
+                  >Noodles</a
+                >
+              </div>
+            </div>
+            <a href="Contact.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Contact</a
+            >
+            <a href="policy.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Policies</a
+            >
+            <a href="blog.html" class="text-white hover:text-[#CA9C5E] py-2"
+              >Blog</a
+            >
+          </nav>
+        </div>
+      </div>
     </header>
 
     <!-- MAIN CONTENT -->
     <main>
-        <!-- Hero Section -->
-        <section class="py-16 md:py-24">
-            <div class="max-w-7xl mx-auto px-4 text-center">
-                <h3 class="text-[#CA9C5E] text-lg md:text-xl mb-6 tracking-wider">HAVE THE BEST FOOD ANYTIME</h3>
-                
-                <div class="flex flex-col md:flex-row items-center justify-center mb-8">
-                    <img src="design.jpeg" alt="" class="w-32 md:w-44 mb-4 md:mb-0 md:mr-12">
-                    <h2 class="text-5xl md:text-7xl lg:text-8xl text-white font-bold text-center">Big Tree's Starters</h2>
-                    <img src="design.jpeg" alt="" class="w-32 md:w-44 mt-4 md:mt-0 md:ml-12">
-                </div>
-                
-                <h4 class="text-white text-lg md:text-xl opacity-80">Spice up the fun with ChopStick Cuisine and nourish your soul.</h4>
-            </div>
-        </section>
+      <!-- Hero Section -->
+      <section class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+          <h3 class="text-[#CA9C5E] text-lg md:text-xl mb-6 tracking-wider">
+            HAVE THE BEST FOOD ANYTIME
+          </h3>
 
-        <!-- Menu Section 1 - Starters -->
-        <section class="py-12">
-            <div class="max-w-7xl mx-auto px-4">
-                <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
-                    <!-- Image -->
-                    <div class="lg:w-1/2">
-                        <img src="s1.jpg" alt="Starters" class="w-full max-w-lg mx-auto lg:mx-0 rounded-lg shadow-2xl">
-                    </div>
-                    
-                    <!-- Menu List -->
-                    <div class="lg:w-1/2 text-white">
-                        <h1 class="text-3xl md:text-4xl text-[#CA9C5E] font-bold mb-4">ChopStick Cusine's Starters Menu</h1>
-                        <p class="text-gray-400 mb-8 leading-relaxed">Effortless comfortable full leather lining. Effortless comfortable full leather lining eye-catching unique detail.</p>
-                        
-                        <div class="mb-8 pb-6 border-b border-gray-700">
-                            <h3 class="text-xl text-[#CA9C5E] mb-4">Sauces</h3>
-                            <div class="space-y-3">
-                                <div class="flex justify-between items-center">
-                                    <span>Clear</span>
-                                    <span class="text-[#CA9C5E]">Rs.550</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>Spicy</span>
-                                    <span class="text-[#CA9C5E]">Rs.645</span>
-                                </div>
-                            </div>
-                            <p class="text-xs text-gray-500 mt-3">*All prices are exclusive of GST & Service Charges.</p>
-                        </div>
+          <div
+            class="flex flex-col md:flex-row items-center justify-center mb-8"
+          >
+            <img
+              src="design.jpeg"
+              alt=""
+              class="w-32 md:w-44 mb-4 md:mb-0 md:mr-12"
+            />
+            <h2
+              class="text-5xl md:text-7xl lg:text-8xl text-white font-bold text-center"
+            >
+              Big Tree's Starters
+            </h2>
+            <img
+              src="design.jpeg"
+              alt=""
+              class="w-32 md:w-44 mt-4 md:mt-0 md:ml-12"
+            />
+          </div>
 
-                        <h3 class="text-2xl text-[#CA9C5E] mb-6 font-semibold">Starters</h3>
-                        
-                        <div class="space-y-4">
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Mexican Nachos</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,595</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Chicken Lollipop Wings</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,195</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>French Fries</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.445</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Korean Chilli Wings</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,295</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Tacos</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,145</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Prawn Tempura</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,295</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Smoked Salmon Roli</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,495</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Brazillian Grilled Prawn</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,245</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Fish n Chips</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,595</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Spanish & Artichoke Dip</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.995</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2 border-b border-gray-800">
-                                <span>Mac & Cheese</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,495</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Divider -->
-        <div class="max-w-7xl mx-auto px-4">
-            <hr class="border-gray-700">
+          <h4 class="text-white text-lg md:text-xl opacity-80">
+            Spice up the fun with ChopStick Cuisine and nourish your soul.
+          </h4>
         </div>
+      </section>
 
-        <!-- Menu Section 2 - Continental & Pan Asian -->
-        <section class="py-12">
-            <div class="max-w-7xl mx-auto px-4">
-                <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
-                    <!-- Images -->
-                    <div class="lg:w-1/2 order-2 lg:order-1">
-                        <img src="s2.jpg" alt="Continental" class="w-full max-w-lg mx-auto lg:mx-0 rounded-lg shadow-2xl mb-6">
-                        <img src="tom-kha-kai-bowl-with-kaffir-lime-leaves-lemongrass-red-onion-galangal-chilli_1150-21527.avif" alt="Thai Dish" class="w-full max-w-lg mx-auto lg:mx-0 rounded-lg shadow-2xl">
-                    </div>
-                    
-                    <!-- Menu List -->
-                    <div class="lg:w-1/2 order-1 lg:order-2 text-white">
-                        <h1 class="text-3xl md:text-4xl text-[#CA9C5E] font-bold mb-8 text-center lg:text-left">Big Tree's Continental</h1>
-                        
-                        <div class="space-y-4 mb-12">
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Twin Chicken</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Herb Crusted Beef</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,595</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Snapper Ala Scampi</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,595</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Mexican Chicken Sizzler</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Grilled Pink Salmon</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.3,945</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Twin Steak</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,480</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Chateaubriand Steak</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,995</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Burnt Butter Beef</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,995</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>The Red Snapper</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,595</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Chicken Tournedos</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,795</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Bagel Chicken</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
-                            </div>
-                        </div>
-                        
-                        <p class="text-xs text-gray-500 mb-10">*All prices are exclusive of GST & Service Charges.</p>
-
-                        <!-- Pan Asian Section -->
-                        <h2 class="text-2xl md:text-3xl text-[#CA9C5E] font-bold mb-6 text-center lg:text-left">ChopStick Cusine Pan Asian</h2>
-                        
-                        <div class="space-y-4">
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Crispy Whole Snapper</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.3,395</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Chilli Chicken Paneer</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,695</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Thai Red Chicken Curry</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,895</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Blackened Beef</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,795</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Black Pepper Beef</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Ultimate Chilli Chicken</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,885</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Chilli Lime Fish</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.2,150</span>
-                            </div>
-                            <div class="flex justify-between items-center py-3 border-b border-gray-800">
-                                <span>Korean Beef Bowl</span>
-                                <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
-                            </div>
-                        </div>
-                        
-                        <p class="text-xs text-gray-500 mt-8">*All prices are exclusive of GST & Service Charges.</p>
-                    </div>
-                </div>
+      <!-- Menu Section 1 - Starters -->
+      <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+          <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+            <!-- Image -->
+            <div class="lg:w-1/2">
+              <img
+                src="s1.jpg"
+                alt="Starters"
+                class="w-full max-w-lg mx-auto lg:mx-0 rounded-lg shadow-2xl"
+              />
             </div>
-        </section>
+
+            <!-- Menu List -->
+            <div class="lg:w-1/2 text-white">
+              <h1 class="text-3xl md:text-4xl text-[#CA9C5E] font-bold mb-4">
+                ChopStick Cusine's Starters Menu
+              </h1>
+              <p class="text-gray-400 mb-8 leading-relaxed">
+                Effortless comfortable full leather lining. Effortless
+                comfortable full leather lining eye-catching unique detail.
+              </p>
+
+              <div class="mb-8 pb-6 border-b border-gray-700">
+                <h3 class="text-xl text-[#CA9C5E] mb-4">Sauces</h3>
+                <div class="space-y-3">
+                  <div class="flex justify-between items-center">
+                    <span>Clear</span>
+                    <span class="text-[#CA9C5E]">Rs.550</span>
+                  </div>
+                  <div class="flex justify-between items-center">
+                    <span>Spicy</span>
+                    <span class="text-[#CA9C5E]">Rs.645</span>
+                  </div>
+                </div>
+                <p class="text-xs text-gray-500 mt-3">
+                  *All prices are exclusive of GST & Service Charges.
+                </p>
+              </div>
+
+              <h3 class="text-2xl text-[#CA9C5E] mb-6 font-semibold">
+                Starters
+              </h3>
+
+              <div class="space-y-4">
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Mexican Nachos</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,595</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Chicken Lollipop Wings</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,195</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>French Fries</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.445</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Korean Chilli Wings</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,295</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Tacos</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,145</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Prawn Tempura</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,295</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Smoked Salmon Roli</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,495</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Brazillian Grilled Prawn</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,245</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Fish n Chips</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,595</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Spanish & Artichoke Dip</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.995</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-2 border-b border-gray-800"
+                >
+                  <span>Mac & Cheese</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,495</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="max-w-7xl mx-auto px-4">
+        <hr class="border-gray-700" />
+      </div>
+
+      <!-- Menu Section 2 - Continental & Pan Asian -->
+      <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+          <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+            <!-- Images -->
+            <div class="lg:w-1/2 order-2 lg:order-1">
+              <img
+                src="s2.jpg"
+                alt="Continental"
+                class="w-full max-w-lg mx-auto lg:mx-0 rounded-lg shadow-2xl mb-6"
+              />
+              <img
+                src="tom-kha-kai-bowl-with-kaffir-lime-leaves-lemongrass-red-onion-galangal-chilli_1150-21527.avif"
+                alt="Thai Dish"
+                class="w-full max-w-lg mx-auto lg:mx-0 rounded-lg shadow-2xl"
+              />
+            </div>
+
+            <!-- Menu List -->
+            <div class="lg:w-1/2 order-1 lg:order-2 text-white">
+              <h1
+                class="text-3xl md:text-4xl text-[#CA9C5E] font-bold mb-8 text-center lg:text-left"
+              >
+                Big Tree's Continental
+              </h1>
+
+              <div class="space-y-4 mb-12">
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Twin Chicken</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Herb Crusted Beef</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,595</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Snapper Ala Scampi</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,595</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Mexican Chicken Sizzler</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Grilled Pink Salmon</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.3,945</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Twin Steak</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,480</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Chateaubriand Steak</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,995</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Burnt Butter Beef</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,995</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>The Red Snapper</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,595</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Chicken Tournedos</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,795</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Bagel Chicken</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-gray-500 mb-10">
+                *All prices are exclusive of GST & Service Charges.
+              </p>
+
+              <!-- Pan Asian Section -->
+              <h2
+                class="text-2xl md:text-3xl text-[#CA9C5E] font-bold mb-6 text-center lg:text-left"
+              >
+                ChopStick Cusine Pan Asian
+              </h2>
+
+              <div class="space-y-4">
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Crispy Whole Snapper</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.3,395</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Chilli Chicken Paneer</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,695</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Thai Red Chicken Curry</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,895</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Blackened Beef</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,795</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Black Pepper Beef</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Ultimate Chilli Chicken</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,885</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Chilli Lime Fish</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.2,150</span>
+                </div>
+                <div
+                  class="flex justify-between items-center py-3 border-b border-gray-800"
+                >
+                  <span>Korean Beef Bowl</span>
+                  <span class="text-[#CA9C5E] font-medium">Rs.1,995</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-gray-500 mt-8">
+                *All prices are exclusive of GST & Service Charges.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER -->
     <footer class="bg-[#0b1517] border-t border-gray-800 mt-16">
-        <div class="max-w-7xl mx-auto px-4 py-12">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
-                <!-- Logo & Description -->
-                <div>
-                    <img src="logo.png" alt="Chopstick Cuisine Logo" class="h-12 mb-4">
-                    <p class="text-gray-400 leading-relaxed">
-                        ChopStick cuisine is a new perspective of food reaching out to all the foodies. A fusion cuisine restaurant, situated on Old Clifton road, block 5. Offering a peaceful ambience and tasty food to spend valuable time with your family.
-                    </p>
-                </div>
-                
-                <!-- Quick Links -->
-                <div>
-                    <h3 class="text-[#CA9C5E] font-semibold text-lg mb-4">Quick Links</h3>
-                    <nav class="flex flex-col space-y-2">
-                        <a href="our menu.html" class="text-white hover:text-[#CA9C5E] transition-colors">Our Menus</a>
-                        <a href="reservation.html" class="text-white hover:text-[#CA9C5E] transition-colors">Reservation</a>
-                        <a href="aboutus.html" class="text-white hover:text-[#CA9C5E] transition-colors">About</a>
-                        <a href="Contact.html" class="text-white hover:text-[#CA9C5E] transition-colors">Contact Us</a>
-                        <a href="career.html" class="text-white hover:text-[#CA9C5E] transition-colors">Careers</a>
-                    </nav>
-                </div>
-                
-                <!-- Copyright -->
-                <div>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                        © Copyright ChopStick Cuisine<br>
-                        All Right Reserved. Designed by Faisal Fayyaz
-                    </p>
-                    <div class="flex flex-col space-y-2 text-sm">
-                        <a href="policy.html" class="text-white hover:text-[#CA9C5E] transition-colors">Privacy Policy</a>
-                        <a href="terms.html" class="text-white hover:text-[#CA9C5E] transition-colors">Terms of Use</a>
-                    </div>
-                </div>
+      <div class="max-w-7xl mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+          <!-- Logo & Description -->
+          <div>
+            <img
+              src="logo.png"
+              alt="Chopstick Cuisine Logo"
+              class="h-12 mb-4"
+            />
+            <p class="text-gray-400 leading-relaxed">
+              ChopStick cuisine is a new perspective of food reaching out to all
+              the foodies. A fusion cuisine restaurant, situated on Old Clifton
+              road, block 5. Offering a peaceful ambience and tasty food to
+              spend valuable time with your family.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="text-[#CA9C5E] font-semibold text-lg mb-4">
+              Quick Links
+            </h3>
+            <nav class="flex flex-col space-y-2">
+              <a
+                href="our menu.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >Our Menus</a
+              >
+              <a
+                href="reservation.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >Reservation</a
+              >
+              <a
+                href="aboutus.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >About</a
+              >
+              <a
+                href="Contact.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >Contact Us</a
+              >
+              <a
+                href="career.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >Careers</a
+              >
+            </nav>
+          </div>
+
+          <!-- Copyright -->
+          <div>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">
+              © Copyright ChopStick Cuisine<br />
+              All Right Reserved. Designed by Faisal Fayyaz
+            </p>
+            <div class="flex flex-col space-y-2 text-sm">
+              <a
+                href="policy.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >Privacy Policy</a
+              >
+              <a
+                href="terms.html"
+                class="text-white hover:text-[#CA9C5E] transition-colors"
+                >Terms of Use</a
+              >
             </div>
+          </div>
         </div>
+      </div>
     </footer>
 
     <!-- Mobile Menu Script -->
     <script>
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-    </script>
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
 
-</body>
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
 </html>
